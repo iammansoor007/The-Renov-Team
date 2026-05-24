@@ -1,7 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { Home, Sun, Droplets } from "lucide-react";
-import PaintDivider from "./ui/PaintDivider";
 
 import heroBg from "@/assets/hero-bg.png";
 import {
@@ -571,12 +570,12 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/15 via-transparent to-transparent" />
       </div>
 
-      <div className="relative z-10 min-h-screen flex items-center pt-32 pb-16 lg:py-24">
+      <div className="relative z-10 min-h-screen flex items-center pt-24 pb-16 lg:py-24">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
-            <div className="lg:col-span-7 flex flex-col items-center lg:items-start gap-6 text-center lg:text-left">
+            <div className="lg:col-span-7 flex flex-col items-center lg:items-start gap-4 text-center lg:text-left">
               <motion.div
-                className="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-2 mx-auto lg:mx-0 border border-white/10"
+                className="mt-2  inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-2 mx-auto lg:mx-0 border border-white/10"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
@@ -588,7 +587,7 @@ const Hero = () => {
               </motion.div>
 
               <motion.h1
-                className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white lg:leading-[1.1] tracking-tight uppercase"
+                className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white lg:leading-[1.1] tracking-tight uppercase"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
@@ -627,7 +626,7 @@ const Hero = () => {
                         onMouseEnter={() => setHoveredButton(idx)}
                         onMouseLeave={() => setHoveredButton(null)}
                         className={`
-                          group relative overflow-hidden px-8 py-4 rounded-none sm:rounded-2xl w-full sm:w-auto 
+                          group relative overflow-hidden px-8 py-4 rounded-xl sm:rounded-2xl w-full sm:w-auto 
                           inline-flex items-center justify-center gap-3 text-base font-bold transition-all duration-500
                           ${useSecondaryStyle
                             ? "bg-white text-primary shadow-xl"
@@ -657,7 +656,7 @@ const Hero = () => {
                   const StatIcon =
                     iconComponents[stat.icon as keyof typeof iconComponents];
                   return (
-                    <div key={stat.label} className="flex items-center gap-2.5 sm:gap-3 group">
+                    <div key={stat.label} className="flex items-center justify-center lg:justify-start gap-2.5 sm:gap-3 group mx-auto lg:mx-0">
                       {/* Icon box — always visible, solid bg so it shows clearly on mobile */}
                       <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-primary/15 border border-primary/20 flex-shrink-0 flex items-center justify-center transition-all duration-300 group-hover:bg-primary/25 group-hover:scale-110">
                         {StatIcon
@@ -665,11 +664,11 @@ const Hero = () => {
                           : <span className="w-4 h-4 rounded-full bg-primary" />
                         }
                       </div>
-                      <div className="min-w-0">
-                        <div className="text-base sm:text-xl lg:text-2xl font-black text-white leading-none mb-0.5 truncate">
+                      <div className="min-w-0 text-center lg:text-left">
+                        <div className="text-base sm:text-xl lg:text-2xl font-black text-white leading-none mb-0.5 break-words">
                           {stat.value}
                         </div>
-                        <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-bold text-white/45 truncate">
+                        <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-bold text-white/45 break-words">
                           {stat.label}
                         </div>
                       </div>
@@ -686,10 +685,8 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Integrated Paint Divider - Transitions to the next section */}
-      <div className="absolute bottom-0 left-0 w-full z-1 pointer-events-none opacity-20">
-        <PaintDivider color="hsl(var(--primary))" className="translate-y-[1px]" />
-      </div>
+      {/* Integrated Elegant Transition Fade to Next Section */}
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background to-transparent pointer-events-none z-10" />
     </section >
   );
 };

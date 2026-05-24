@@ -669,7 +669,7 @@ const KnowledgeCard = () => {
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-12 md:py-16 lg:py-20">
 
           {/* Desktop Layout - Two columns with floating image */}
-          <div className="hidden md:grid md:grid-cols-2 gap-8 items-center">
+          <div className="hidden lg:grid lg:grid-cols-2 gap-8 items-center">
             {/* Left Column - Text Content */}
             <div className="max-w-xl">
               <motion.div
@@ -708,17 +708,27 @@ const KnowledgeCard = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="mt-8"
+                className="mt-8 flex flex-wrap gap-4"
               >
-                <motion.a
-                  href={knowledgeCard.buttonLink}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.98 }}
-                  className="relative inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-background text-primary font-bold transition-all duration-300 shadow-lg shadow-[0_10px_40px_rgba(0,0,0,0.3)] hover:bg-muted"
-                >
-                  {knowledgeCard.buttonText}
-                  <Icons.ArrowRight />
-                </motion.a>
+                {knowledgeCard.buttons.map((button: any, idx: number) => (
+                  <motion.a
+                    key={idx}
+                    href={button.href}
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.98 }}
+                    className={`
+                      px-8 py-3.5 rounded-full font-bold transition-all duration-300 shadow-lg
+                      flex items-center gap-2
+                      ${button.primary
+                        ? 'bg-background text-primary hover:bg-muted shadow-[0_10px_40px_rgba(0,0,0,0.3)]'
+                        : 'bg-transparent text-white border-2 border-white/30 hover:bg-background/10 backdrop-blur-sm'
+                      }
+                    `}
+                  >
+                    {button.text}
+                    <Icons.ArrowRight />
+                  </motion.a>
+                ))}
               </motion.div>
 
               {/* Trust Indicators */}
@@ -740,7 +750,7 @@ const KnowledgeCard = () => {
               <motion.div
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute bottom-[-47rem] w-[105%] lg:w-[100%]"
+                className="absolute bottom-[-32rem] w-[85%] lg:w-[90%]"
                 style={{ right: '1%' }}
               >
                 <img
@@ -753,92 +763,72 @@ const KnowledgeCard = () => {
             </div>
           </div>
 
-          {/* Mobile Layout - Centered text with vector above */}
-          <div className="md:hidden">
-            {/* Mobile Vector Image - Top */}
+          {/* Mobile Layout - Centered text, no image */}
+          <div className="lg:hidden text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="relative mb-8"
+              className="inline-block mb-4"
             >
-              <motion.div
-                animate={{
-                  y: [0, -8, 0],
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-                className="w-full max-w-[280px] sm:max-w-[350px] mx-auto"
-              >
-                <img
-                  src={faqvector}
-                  alt="FAQ Support"
-                  className="w-full h-auto object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.3)]"
-                />
-              </motion.div>
+              <span className="px-3 py-1.5 text-xs font-semibold bg-background/20 border border-white/30 rounded-full text-white/90 backdrop-blur-sm">
+                STILL HAVE QUESTIONS?
+              </span>
             </motion.div>
 
-            {/* Mobile Text Content */}
-            <div className="text-center">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                className="inline-block mb-4"
-              >
-                <span className="px-3 py-1.5 text-xs font-semibold bg-background/20 border border-white/30 rounded-full text-white/90 backdrop-blur-sm">
-                  STILL HAVE QUESTIONS?
-                </span>
-              </motion.div>
+            <motion.h2
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+              className="text-3xl sm:text-4xl font-bold leading-[1.2] text-white [&_span]:text-white"
+              dangerouslySetInnerHTML={{ __html: knowledgeCard.title }}
+            />
 
-              <motion.h2
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.15 }}
-                className="text-3xl sm:text-4xl font-bold leading-[1.2] text-white [&_span]:text-white"
-                dangerouslySetInnerHTML={{ __html: knowledgeCard.title }}
-              />
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="mt-3 text-white font-medium text-base max-w-md mx-auto"
+            >
+              {knowledgeCard.description}
+            </motion.p>
 
-              <motion.p
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="mt-3 text-white font-medium text-base max-w-md mx-auto"
-              >
-                {knowledgeCard.description}
-              </motion.p>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.25 }}
-                className="mt-6 flex flex-col sm:flex-row gap-3 justify-center"
-              >
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="mt-6 flex flex-col sm:flex-row gap-3 justify-center"
+            >
+              {knowledgeCard.buttons.map((button: any, idx: number) => (
                 <motion.a
-                  href={knowledgeCard.buttonLink}
+                  key={idx}
+                  href={button.href}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.98 }}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-background text-primary font-bold shadow-lg"
+                  className={`
+                    px-6 py-3 rounded-full font-bold transition-all duration-300 shadow-lg
+                    flex items-center justify-center gap-2
+                    ${button.primary
+                      ? 'bg-background text-primary hover:bg-gray-100'
+                      : 'bg-transparent text-white border-2 border-white/30 hover:bg-background/10'
+                    }
+                  `}
                 >
-                  {knowledgeCard.buttonText}
+                  {button.text}
                   <Icons.ArrowRight />
                 </motion.a>
-              </motion.div>
+              ))}
+            </motion.div>
 
-              {/* Trust Badges - Mobile */}
-              <div className="mt-6 flex flex-wrap justify-center gap-2">
-                <TrustBadge label="Quick Response" color="green" />
-                <TrustBadge label="Expert Support" color="blue" />
-                <TrustBadge label="24/7 Available" color="yellow" />
-              </div>
+            {/* Trust Badges - Mobile */}
+            <div className="mt-6 flex flex-wrap justify-center gap-2">
+              <TrustBadge label="Quick Response" color="green" />
+              <TrustBadge label="Expert Support" color="blue" />
+              <TrustBadge label="24/7 Available" color="yellow" />
             </div>
           </div>
         </div>

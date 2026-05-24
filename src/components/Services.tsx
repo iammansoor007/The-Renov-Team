@@ -6,29 +6,28 @@ import {
   Layout, Building, CheckCircle, Phone, Zap,
 } from "lucide-react";
 import completeData from "../src/data/completeData.json";
-import PaintDivider from "./ui/PaintDivider";
-import roofInspection from "@/assets/roofinspection.jpg";
-import solarServices from "@/assets/solar.jpg";
-import roofMaintenance from "@/assets/roofmaintaince.jpg";
-import shingleRoofing from "@/assets/shingleroofing.jpg";
-import metalRoofing from "@/assets/metalroofing.jpg";
-import flatRoofing from "@/assets/flatroofing.jpg";
-import skylightInstallation from "@/assets/skylight.jpg";
-import atticInsulation from "@/assets/attic.jpg";
-import gutterServices from "@/assets/gutter.jpg";
-import roofRepairImg from "@/assets/roofingbg.jpg";
+import imgResidential from "@/assets/residental.jpg";
+import imgCommercial from "@/assets/commericail.jpg";
+import imgNewConstruction from "@/assets/newconstuction.jpg";
+import imgRoofing from "@/assets/roofing.jpg";
+import imgJanitorial from "@/assets/janotorial.jpg";
+import imgDemo from "@/assets/demo.png";
+import imgFraming from "@/assets/framing.png";
+import imgDrywall from "@/assets/drywall.png";
+import imgPainting from "@/assets/painting.png";
+import imgFlooring from "@/assets/flooring.png";
 
 const serviceImageMap: Record<string, string> = {
-  "01": roofInspection,
-  "02": solarServices,
-  "03": roofMaintenance,
-  "04": shingleRoofing,
-  "05": metalRoofing,
-  "06": flatRoofing,
-  "07": skylightInstallation,
-  "08": atticInsulation,
-  "09": gutterServices,
-  "10": roofRepairImg,
+  "01": imgResidential,
+  "02": imgCommercial,
+  "03": imgNewConstruction,
+  "04": imgRoofing,
+  "05": imgJanitorial,
+  "06": imgDemo,
+  "07": imgFraming,
+  "08": imgDrywall,
+  "09": imgPainting,
+  "10": imgFlooring,
 };
 
 const iconMap: Record<string, React.ElementType> = {
@@ -250,37 +249,19 @@ const Services = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.65 }}
           className="relative overflow-hidden rounded-3xl"
-          style={{ background: "linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--secondary)/0.75) 35%, hsl(var(--secondary)/0.9) 65%, hsl(var(--secondary)) 100%)" }}
+          style={{
+            background: "linear-gradient(135deg, #25140b 0%, #683a12 50%, #f7b718 100%)",
+            boxShadow: "0 25px 60px rgba(104,58,18,0.25)"
+          }}
         >
-          {/* Grid lines — white so they're visible on red bg */}
-          <div className="absolute inset-0 pointer-events-none" style={{
-            backgroundImage: `linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
-                              linear-gradient(to right, rgba(255,255,255,0.08) 1px, transparent 1px)`,
-            backgroundSize: "48px 48px",
-          }} />
-
-          {/* Diagonal accent lines */}
-          <div className="absolute inset-0 pointer-events-none opacity-[0.07]" style={{
-            backgroundImage: "repeating-linear-gradient(60deg, #ffffff 0px, #ffffff 1px, transparent 1px, transparent 60px)",
-          }} />
-
-          {/* Top-right radial glow — warm highlight */}
-          <div className="absolute -top-24 -right-24 w-[480px] h-[480px] pointer-events-none"
-            style={{ background: "radial-gradient(ellipse, hsl(var(--primary)/0.35) 0%, transparent 65%)" }} />
-
-          {/* Bottom-left dark shadow glow */}
-          <div className="absolute -bottom-24 -left-24 w-[400px] h-[400px] pointer-events-none"
-            style={{ background: "radial-gradient(ellipse, rgba(0,0,0,0.35) 0%, transparent 70%)" }} />
-
-          {/* Centre horizontal glow strip */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
-                          w-[700px] h-[180px] pointer-events-none"
-            style={{ background: "radial-gradient(ellipse, rgba(255,200,200,0.12) 0%, transparent 65%)" }} />
-
-          {/* Inset border */}
-          <div className="absolute inset-0 rounded-3xl pointer-events-none" style={{
-            boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12), 0 32px 80px -16px hsl(var(--primary)/0.4)",
-          }} />
+          {/* Technical Grid Pattern */}
+          <div
+            className="absolute inset-0 opacity-[0.08]"
+            style={{
+              backgroundImage: `linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)`,
+              backgroundSize: '45px 45px'
+            }}
+          />
 
           {/* Content */}
           <div className="relative z-10 px-8 py-14 md:px-16 md:py-16">
@@ -322,38 +303,26 @@ const Services = () => {
               {/* Right buttons */}
               <div className="flex flex-col gap-3 w-full lg:w-auto lg:min-w-[240px] shrink-0">
 
-                {/* Primary — red gradient */}
+                {/* Primary Button */}
                 <motion.a
                   href={cta.buttonLink}
-                  whileHover={{ scale: 1.04, y: -2 }}
-                  whileTap={{ scale: 0.97 }}
-                  className="group/b1 relative flex items-center justify-center gap-3
-                             px-10 py-5 rounded-2xl overflow-hidden font-black text-sm
-                             uppercase tracking-widest text-white transition-all duration-300"
-                  style={{ background: "linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary)/0.85), hsl(var(--primary)))" }}
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="flex items-center justify-center gap-2 px-8 py-3.5 rounded-full font-bold transition-all duration-300 shadow-[0_10px_40px_rgba(0,0,0,0.3)] bg-background text-primary hover:bg-muted"
                 >
-                  <div className="absolute inset-0 bg-white/0 group-hover/b1:bg-white/10 transition-all duration-300" />
-                  <span className="relative">{cta.buttonText}</span>
-                  <ArrowRight className="relative w-4 h-4 group-hover/b1:translate-x-1 transition-transform" />
+                  {cta.buttonText}
+                  <ArrowRight className="w-5 h-5" />
                 </motion.a>
 
-                {/* Secondary — gradient border */}
+                {/* Secondary Button */}
                 <motion.a
                   href="tel:+1234567890"
-                  whileHover={{ scale: 1.04, y: -2 }}
-                  whileTap={{ scale: 0.97 }}
-                  className="group/b2 relative flex items-center justify-center gap-3
-                             px-10 py-5 rounded-2xl overflow-hidden font-bold text-sm
-                             uppercase tracking-widest text-white/80
-                             hover:text-white transition-all duration-300"
-                  style={{
-                    background: "linear-gradient(hsl(var(--secondary)/0.95), hsl(var(--secondary)/0.95)) padding-box, linear-gradient(135deg, hsl(var(--primary)/0.6), hsl(var(--primary)/0.3)) border-box",
-                    border: "1px solid transparent",
-                  }}
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="flex items-center justify-center gap-2 px-8 py-3.5 rounded-full font-bold transition-all duration-300 backdrop-blur-sm bg-transparent text-white border-2 border-white/30 hover:bg-background/10"
                 >
-                  <div className="absolute inset-0 bg-white/0 group-hover/b2:bg-white/5 transition-all duration-300" />
-                  <Phone className="relative w-4 h-4" />
-                  <span className="relative">Call Now</span>
+                  <Phone className="w-5 h-5" />
+                  Call Now
                 </motion.a>
               </div>
             </div>
@@ -361,10 +330,8 @@ const Services = () => {
         </motion.div>
       </div>
 
-      {/* Divider */}
-      <div className="absolute bottom-0 left-0 w-full z-0 pointer-events-none">
-        <PaintDivider color="hsl(var(--primary))" className="translate-y-[1px]" />
-      </div>
+      {/* Integrated Elegant Transition Fade */}
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background to-transparent pointer-events-none z-10" />
     </section>
   );
 };

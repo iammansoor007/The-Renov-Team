@@ -612,26 +612,26 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
         {/* Luxury Mahogany-to-Amber-to-Gold Metallic Gradient Background */}
         <div
           className="absolute inset-0"
-            style={{
-              background: "linear-gradient(135deg, #25140b 0%, #683a12 50%, #f7b718 100%)",
-              boxShadow: "0 25px 60px rgba(104,58,18,0.25)"
-            }}
-          />
+          style={{
+            background: "linear-gradient(135deg, #25140b 0%, #683a12 50%, #f7b718 100%)",
+            boxShadow: "0 25px 60px rgba(104,58,18,0.25)"
+          }}
+        />
 
-          {/* Technical Grid Pattern */}
-          <div
-            className="absolute inset-0 opacity-[0.08]"
-            style={{
-              backgroundImage: `linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)`,
-              backgroundSize: '45px 45px'
-            }}
-          />
+        {/* Technical Grid Pattern */}
+        <div
+          className="absolute inset-0 opacity-[0.08]"
+          style={{
+            backgroundImage: `linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)`,
+            backgroundSize: '45px 45px'
+          }}
+        />
 
         {/* Main Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-12 md:py-16 lg:py-20">
 
           {/* Desktop Layout - Two columns with floating image */}
-          <div className="hidden md:grid md:grid-cols-2 gap-8 items-center">
+          <div className="hidden lg:grid lg:grid-cols-2 gap-8 items-center">
             {/* Left Column - Text Content */}
             <div className="max-w-xl">
               <motion.div
@@ -704,8 +704,8 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
             {/* Right Column - Floating Image */}
             <div className="relative">
               <motion.div
-                className="absolute right-0 bottom-[-47rem] w-[115%] lg:w-[125%]"
-                style={{ right: '-20%' }}
+                className="absolute right-0 bottom-[-32rem] w-[95%] lg:w-[105%]"
+                style={{ right: '-15%' }}
               >
                 <img
                   src={vectoroverlay}
@@ -718,7 +718,7 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
           </div>
 
           {/* Mobile Layout - Centered text, no image */}
-          <div className="md:hidden text-center">
+          <div className="lg:hidden text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

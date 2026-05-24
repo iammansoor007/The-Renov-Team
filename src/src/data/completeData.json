@@ -832,8 +832,18 @@
     "knowledgeCard": {
       "title": "Still Have Questions?",
       "description": "Our remodeling and construction experts are ready to help with your specific project needs.",
-      "buttonText": "Contact Our Team",
-      "buttonLink": "#contact"
+      "buttons": [
+        {
+          "text": "Contact Our Team",
+          "href": "#contact",
+          "primary": true
+        },
+        {
+          "text": "View Services",
+          "href": "#services",
+          "primary": false
+        }
+      ]
     }
   },
   "quote": {

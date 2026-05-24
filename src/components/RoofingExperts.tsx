@@ -2,7 +2,6 @@ import { motion, useInView, useReducedMotion } from "framer-motion";
 import { useRef, useEffect, useState, useCallback, useMemo, memo } from "react";
 import AboutImg from "@/assets/aboutimagee.png";
 import completeData from "../src/data/completeData.json";
-import PaintDivider from "./ui/PaintDivider";
 
 const Counter = memo(
   ({
@@ -449,10 +448,8 @@ export default function AboutSection() {
         </svg>
       </div>
 
-      {/* Integrated Paint Divider - Transitions to Services */}
-      <div className="absolute bottom-0 left-0 w-full z-0 pointer-events-none">
-        <PaintDivider color="hsl(var(--primary))" className="translate-y-[1px]" />
-      </div>
+      {/* Integrated Elegant Transition Fade to Services */}
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background to-transparent pointer-events-none z-10" />
     </section>
   );
 }
