@@ -2,54 +2,54 @@
   "navbar": {
     "services": [
       {
-        "title": "ROOFING SOLUTIONS",
-        "description": "Expert residential and commercial roofing installations and replacements",
+        "title": "REMODELING & CONSTRUCTION",
+        "description": "Residential and commercial remodeling, build-outs, and new construction",
         "icon": "Home",
         "items": [
-          "Shingle Roofing",
-          "Metal Roofing",
-          "Flat Roofing",
-          "Roof Repairs",
-          "Roof Replacement"
+          "Kitchen Remodeling",
+          "Bathroom Remodeling",
+          "Whole-Home Remodeling",
+          "Commercial Build-Outs",
+          "New Construction"
         ],
         "features": [
-          "Quality Craftsmanship",
-          "Insurance Claims Assistance",
-          "Competitive Retail Pricing"
+          "Dedicated Project Coordination",
+          "Clear Communication",
+          "Clean & Respectful Crews"
         ]
       },
       {
-        "title": "INSPECTIONS & MAINTENANCE",
-        "description": "Thorough assessments and tune-ups to protect your investment",
+        "title": "ROOFING & EXTERIORS",
+        "description": "Reliable roofing repairs, replacements, and storm damage restoration",
         "icon": "ClipboardCheck",
         "items": [
-          "Roof Inspections",
-          "Gutter Cleaning",
-          "Roof Tune-Ups",
-          "Sealing Accessories",
-          "Roof Algae Cleaning"
+          "Roof Repair",
+          "Roof Replacement",
+          "Storm Damage Roofing",
+          "Gutter Services",
+          "Insurance Claim Support"
         ],
         "features": [
-          "Thorough Property Assessment",
-          "Preventative Maintenance",
-          "Extended Roof Longevity"
+          "Licensed & Insured",
+          "Fast Turnaround",
+          "1-Year Workmanship Warranty"
         ]
       },
       {
-        "title": "SOLAR & ADDITIONAL",
-        "description": "Solar panel solutions and specialty roofing services",
+        "title": "JANITORIAL & CLEANING",
+        "description": "Dependable janitorial services and post-construction cleanup",
         "icon": "Sun",
         "items": [
-          "Solar Panel Installation",
-          "Solar Panel Removal",
-          "Skylight Installation",
-          "Attic Insulation",
-          "Gutter Installation"
+          "Office Cleaning",
+          "Apartment Turnover Cleaning",
+          "Post-Construction Cleaning",
+          "Facility Cleaning",
+          "Commercial Janitorial"
         ],
         "features": [
-          "One-Stop Shop",
-          "Energy Efficiency",
-          "Professional Installation"
+          "Scheduled Service",
+          "Detail-Oriented",
+          "Bilingual Support"
         ]
       }
     ],
@@ -60,72 +60,72 @@
         "icon": "Home"
       },
       {
-        "label": "Services",
-        "href": "#services",
-        "icon": "Briefcase"
-      },
-      {
-        "label": "Portfolio",
-        "href": "#portfolio",
-        "icon": "FileText"
-      },
-      {
         "label": "About",
         "href": "#about",
         "icon": "Users"
       },
       {
-        "label": "FAQ",
-        "href": "#faq",
+        "label": "Services",
+        "href": "#services",
+        "icon": "Briefcase"
+      },
+      {
+        "label": "Projects",
+        "href": "#portfolio",
+        "icon": "FileText"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact",
         "icon": "MessageSquare"
       }
     ],
     "stats": [
       {
-        "value": "2023",
-        "label": "Established",
-        "icon": "Calendar"
-      },
-      {
-        "value": "Dallas",
-        "label": "Headquarters",
+        "value": "Nationwide",
+        "label": "Service Area",
         "icon": "MapPin"
       },
       {
-        "value": "100%",
-        "label": "Satisfaction Priority",
+        "value": "Amarillo",
+        "label": "Headquarters",
+        "icon": "Home"
+      },
+      {
+        "value": "Licensed",
+        "label": "Bonded & Insured",
         "icon": "Star"
       },
       {
-        "value": "Free",
-        "label": "Consultation",
-        "icon": "MessageSquare"
+        "value": "1-Year",
+        "label": "Workmanship Warranty",
+        "icon": "Shield"
       }
     ],
     "cta": {
-      "title": "Get Your Free Consultation",
-      "description": "Expert roofing and solar solutions tailored to your needs",
-      "buttonText": "Contact Us",
+      "title": "Get Your Free Quote Today",
+      "description": "Remodeling, construction, roofing, and janitorial services tailored to your needs",
+      "buttonText": "Request a Quote",
       "buttonLink": "#contact"
     }
   },
   "hero": {
-    "badge": "Ascend to Excellence",
+    "badge": "Nationwide General Contractor",
     "headlines": [
-      "Expert Roofing",
-      "& Solar Solutions",
-      "You Can Trust"
+      "Remodeling & Construction",
+      "Services in",
+      "Amarillo, TX"
     ],
-    "description": "Whether it's residential or commercial, we ensure top-quality work. Our team's dedication to quality craftsmanship and exceptional customer care sets us apart. Contact us today for a free consultation!",
+    "description": "Licensed, bonded, and insured general contractor specializing in residential, commercial, and multi-unit remodeling and construction projects. We combine skilled trades, fast response, and clear communication to deliver results you can be proud of.",
     "buttons": [
       {
-        "text": "Get Free Consultation",
+        "text": "Get a Free Quote",
         "href": "#contact",
         "primary": true,
         "icon": "FiArrowRight"
       },
       {
-        "text": "Our Services",
+        "text": "View Services",
         "href": "#services",
         "primary": false,
         "icon": "FiArrowRight"
@@ -133,45 +133,45 @@
     ],
     "stats": [
       {
-        "value": "Dallas, TX",
+        "value": "Amarillo, TX",
         "label": "Headquarters",
         "icon": "FiMapPin"
       },
       {
-        "value": "2023",
-        "label": "Founded",
+        "value": "Nationwide",
+        "label": "Projects",
         "icon": "RiBuildingLine"
       },
       {
-        "value": "5-Star",
-        "label": "Service",
-        "icon": "FiStar"
+        "value": "Bilingual",
+        "label": "English & Spanish",
+        "icon": "FiMessageSquare"
       },
       {
-        "value": "Free",
-        "label": "Consultation",
-        "icon": "FiThumbsUp"
+        "value": "1-Year",
+        "label": "Warranty",
+        "icon": "FiShield"
       }
     ]
   },
   "about": {
-    "badge": "Founded 2023",
+    "badge": "Get to Know Us",
     "headline": {
       "prefix": "Welcome to",
-      "highlight": "Apex Roofing",
-      "suffix": "& Solar."
+      "highlight": "The Renov Team",
+      "suffix": "LLC."
     },
-    "description": "Our journey began in the heart of <span class=\"font-semibold text-primary\">Dallas, Texas</span>. With a focus on delivering exceptional roofing solutions for both residential and commercial properties, we pride ourselves on our professionalism and expertise. Whether you need assistance with insurance claims or prefer our competitive retail pricing, rest assured that we have you covered.",
+    "description": "We are a licensed, bonded, and insured general contractor based in <span class=\"font-semibold text-primary\">Amarillo, Texas</span>. We help homeowners, property managers, and business owners complete projects with a simple promise: fast response, clear communication, and results you can feel proud of—backed by a clean jobsite standard and a process designed to keep projects moving. We also support qualified projects nationwide.",
     "image": {
-      "src": "ApexRoofingTeam",
-      "alt": "Apex Roofing & Solar professional roofing team",
-      "badge": "Ascend to Excellence"
+      "src": "TheRenovTeamCrew",
+      "alt": "The Renov Team professional remodeling crew",
+      "badge": "Remodeling & Construction Experts"
     },
     "stats": [
       {
-        "value": 2023,
+        "value": 0,
         "suffix": "",
-        "label": "Year Founded"
+        "label": "Hidden Fees"
       },
       {
         "value": 100,
@@ -179,55 +179,55 @@
         "label": "Client Satisfaction Priority"
       },
       {
-        "value": 0,
-        "suffix": "",
-        "label": "Hidden Fees"
+        "value": 1,
+        "suffix": " Year",
+        "label": "Workmanship Warranty"
       }
     ],
     "buttons": [
       {
-        "text": "FREE CONSULTATION",
+        "text": "REQUEST A QUOTE",
         "href": "#contact",
         "primary": true
       },
       {
-        "text": "ABOUT OUR COMPANY",
+        "text": "OUR FULL STORY",
         "href": "#about-story",
         "primary": false
       }
     ],
     "trustBadges": {
-      "founded": 2023,
-      "headquarters": "Dallas, Texas"
+      "founded": "",
+      "headquarters": "Amarillo, Texas"
     }
   },
   "aboutStory": {
     "badge": "Our Story",
     "headline": {
       "prefix": "Meet the",
-      "highlight": "Owner",
-      "suffix": "— Luis Hermocilla"
+      "highlight": "Founder",
+      "suffix": "— Jose Mata"
     },
     "description": [
-      "Our journey began in the heart of Dallas, Texas. The owner, Luis Hermocilla, grew tired of greedy contractors overpromising and underdelivering. After working in the roofing industry for several years, he created his own company with a mission to be different.",
-      "Founded in 2023, Apex Roofing & Solar aims to be the apex in roofing while providing exemplary service. We take immense pride in providing top-notch service to our valued customers.",
-      "Our team's dedication to quality craftsmanship and exceptional customer care sets us apart in the residential and commercial roofing industry. Whether you are dealing with an insurance claim or seeking retail pricing options, you can trust us to deliver unparalleled service from start to finish."
+      "The Renov Team was founded by Jose Mata, a general contractor who developed his passion for remodeling through hands-on experience on real job sites. The company began with small renovation projects and grew into a nationwide operation focused on larger, professionally managed remodels and construction work.",
+      "The name 'The Renov Team' comes from 'renovations'—a reflection of the company's roots and the commitment to transforming properties with care, structure, and accountability.",
+      "Our mission is to deliver remodeling and construction projects with excellence, transparency, and organization—providing clients with dependable results, consistent updates, and professional project management from start to finish."
     ],
     "image": {
-      "src": "LuisHermocilla",
-      "alt": "Luis Hermocilla - Owner, Apex Roofing & Solar",
+      "src": "JoseMata",
+      "alt": "Jose Mata - Owner, The Renov Team",
       "badge": "Owner & Founder"
     },
     "stats": [
       {
-        "value": 2023,
-        "suffix": "",
-        "label": "Year Founded"
+        "value": "Amarillo",
+        "suffix": ", TX",
+        "label": "Headquarters"
       },
       {
-        "value": "Dallas",
+        "value": "Nationwide",
         "suffix": "",
-        "label": "Headquarters"
+        "label": "Service Area"
       },
       {
         "value": "100%",
@@ -240,21 +240,21 @@
     "badge": "Our Services",
     "headline": {
       "prefix": "Comprehensive",
-      "highlight": "Roofing & Solar",
+      "highlight": "Remodeling & Construction",
       "suffix": "Solutions"
     },
     "description": [
-      "Apex Roofing & Solar offers a comprehensive range of services to meet your roofing needs. From roof inspections and repairs to complete roof replacements, our experienced team ensures top-quality workmanship.",
-      "We specialize in shingle roofing, metal roofing, and flat roofing installations. Additionally, we provide gutter cleaning, skylight installation, and attic insulation services to enhance the functionality and longevity of your roof."
+      "The Renov Team offers a full spectrum of services for residential and commercial clients. From kitchen remodels and bathroom updates to complete new builds and roofing replacements, we provide organized, professional execution.",
+      "We also offer reliable janitorial and cleaning services for businesses and property managers, ensuring your spaces are always ready for customers, tenants, and inspections."
     ],
     "stats": [
       {
-        "value": 3,
+        "value": 4,
         "suffix": "",
         "label": "Core Services"
       },
       {
-        "value": 8,
+        "value": 15,
         "suffix": "+",
         "label": "Specialty Offerings"
       },
@@ -267,188 +267,188 @@
     "services": [
       {
         "number": "01",
-        "title": "Roof Inspection",
-        "description": "A thorough assessment of your roof, gutters, skylights, chimneys, and property. Identify potential issues before they become costly problems.",
-        "icon": "Search",
-        "tag": "Inspection",
+        "title": "Residential Remodeling",
+        "description": "From updating one space to transforming the whole home, we handle the plan, trades, schedule, and finish details.",
+        "icon": "Home",
+        "tag": "Residential",
         "features": [
-          "Roof Assessment",
-          "Gutter Inspection",
-          "Skylight Check",
-          "Chimney Inspection"
+          "Kitchen Remodeling",
+          "Bathroom Remodeling",
+          "Whole-Home Remodels",
+          "Room Additions"
         ]
       },
       {
         "number": "02",
-        "title": "Solar Panel Services",
-        "description": "Need to remove or install solar panels? We are your one-stop shop for all solar roofing needs with professional installation and removal.",
-        "icon": "Sun",
-        "tag": "Solar",
+        "title": "Commercial Remodeling",
+        "description": "Supporting business owners and developers with tenant improvements and commercial build-outs delivered on schedule.",
+        "icon": "Building2",
+        "tag": "Commercial",
         "features": [
-          "Solar Panel Installation",
-          "Solar Panel Removal",
-          "Seamless Integration",
-          "Energy Efficiency"
+          "Tenant Improvements",
+          "Medical Clinic Remodeling",
+          "Office Remodeling",
+          "Restaurant Remodeling"
         ]
       },
       {
         "number": "03",
-        "title": "Roof Maintenance & Tune-Ups",
-        "description": "Roof tune-ups including sealing all accessories and exposed nail heads. Gutter cleaning and roof algae cleaning services also available.",
-        "icon": "Wrench",
-        "tag": "Maintenance",
+        "title": "New Construction",
+        "description": "Ground-up builds with organized scheduling, trade coordination, and consistent progress updates for qualified projects nationwide.",
+        "icon": "Hammer",
+        "tag": "New Builds",
         "features": [
-          "Sealing Accessories",
-          "Sealing Nail Heads",
-          "Gutter Cleaning",
-          "Roof Algae Cleaning"
+          "Custom Home Builds",
+          "Commercial New Builds",
+          "Multifamily Construction",
+          "Design-Build Coordination"
         ]
       },
       {
         "number": "04",
-        "title": "Shingle Roofing",
-        "description": "Professional shingle roofing installation and replacement for residential and commercial properties using premium materials.",
-        "icon": "Home",
-        "tag": "Installation",
+        "title": "Roofing Services",
+        "description": "Reliable roofing for homeowners and property managers, including repairs, replacements, and storm-related work.",
+        "icon": "Shield",
+        "tag": "Roofing",
         "features": [
-          "Asphalt Shingles",
-          "Architectural Shingles",
-          "Full Replacement",
-          "New Construction"
+          "Roof Repair",
+          "Roof Replacement",
+          "Storm Damage Roofing",
+          "Insurance Claim Assistance"
         ]
       },
       {
         "number": "05",
-        "title": "Metal Roofing",
-        "description": "Durable, energy-efficient metal roofing systems offering superior protection and longevity for your property.",
-        "icon": "Hammer",
-        "tag": "Metal",
+        "title": "Janitorial & Cleaning",
+        "description": "Dependable janitorial services and cleaning support that protects your reputation and keeps spaces ready for use.",
+        "icon": "Droplets",
+        "tag": "Cleaning",
         "features": [
-          "Standing Seam",
-          "Metal Panels",
-          "Energy Efficient",
-          "Long Lifespan"
+          "Office Cleaning",
+          "Apartment Turnover Cleaning",
+          "Post-Construction Cleaning",
+          "Facility Cleaning"
         ]
       },
       {
         "number": "06",
-        "title": "Flat Roofing",
-        "description": "Expert flat roofing installations for commercial and residential applications with reliable, watertight systems.",
-        "icon": "Building2",
-        "tag": "Commercial",
+        "title": "Demo & Haul-Off",
+        "description": "Professional demolition and debris removal services to prepare your site for the next phase of construction or remodeling.",
+        "icon": "Wrench",
+        "tag": "Prep",
         "features": [
-          "TPO Systems",
-          "EPDM Roofing",
-          "Modified Bitumen",
-          "Commercial Grade"
+          "Interior Demo",
+          "Exterior Removal",
+          "Site Cleanup",
+          "Eco-Friendly Disposal"
         ]
       },
       {
         "number": "07",
-        "title": "Skylight Installation",
-        "description": "Enhance natural lighting and energy efficiency with professional skylight installation integrated with your roofing system.",
-        "icon": "CloudSun",
-        "tag": "Specialty",
+        "title": "Framing & Carpentry",
+        "description": "Expert framing and finish carpentry services to build, shape, and detail your space with precision and quality.",
+        "icon": "Tool",
+        "tag": "Carpentry",
         "features": [
-          "Natural Lighting",
-          "Energy Savings",
-          "Custom Placement",
-          "Weather-Tight Seal"
+          "Rough Framing",
+          "Finish Carpentry",
+          "Trim & Molding",
+          "Structural Repairs"
         ]
       },
       {
         "number": "08",
-        "title": "Attic Insulation",
-        "description": "Improve energy efficiency and comfort with professional attic insulation services that complement your roofing system.",
-        "icon": "Thermometer",
-        "tag": "Insulation",
+        "title": "Drywall & Texture",
+        "description": "Professional drywall installation, finishing, and texturing for smooth, paint-ready surfaces in any room.",
+        "icon": "Layers",
+        "tag": "Interior",
         "features": [
-          "Energy Efficiency",
-          "Temperature Control",
-          "Moisture Protection",
-          "Cost Savings"
+          "Drywall Hanging",
+          "Taping & Mudding",
+          "Texture Matching",
+          "Repair & Patching"
         ]
       },
       {
         "number": "09",
-        "title": "Gutter Services",
-        "description": "Complete gutter cleaning and installation services to protect your property from water damage.",
-        "icon": "Droplets",
-        "tag": "Drainage",
+        "title": "Painting Services",
+        "description": "Interior and exterior painting with meticulous prep and clean lines, transforming the look and feel of your property.",
+        "icon": "Palette",
+        "tag": "Finishes",
         "features": [
-          "Gutter Cleaning",
-          "Gutter Installation",
-          "Downspout Service",
-          "Water Diversion"
+          "Interior Painting",
+          "Exterior Painting",
+          "Cabinet Refinishing",
+          "Detail & Trim Work"
         ]
       },
       {
         "number": "10",
-        "title": "Roof Repairs",
-        "description": "Expert roof repair services addressing leaks, storm damage, and general wear to extend the life of your roof.",
-        "icon": "Shield",
-        "tag": "Repair",
+        "title": "Flooring & Tile",
+        "description": "Complete flooring and tile installation services from hardwood and laminate to ceramic, porcelain, and luxury vinyl.",
+        "icon": "Grid",
+        "tag": "Installation",
         "features": [
-          "Leak Repair",
-          "Storm Damage Repair",
-          "Shingle Replacement",
-          "Emergency Service"
+          "Hardwood & Laminate",
+          "Tile Installation",
+          "Vinyl & LVP",
+          "Countertops & Backsplashes"
         ]
       }
     ],
     "cta": {
-      "title": "Ready for Expert Roofing Service?",
-      "description": "Apex Roofing & Solar provides comprehensive roofing and solar solutions tailored to your specific needs. Contact us for your free consultation.",
-      "buttonText": "Book Now",
+      "title": "Not Sure Where Your Project Fits?",
+      "description": "Tell us what you're working on and we'll point you in the right direction. Contact us for your free consultation and quote today.",
+      "buttonText": "Contact Us",
       "buttonLink": "#contact"
     }
   },
   "whyChooseUs": {
     "section": {
       "badge": "WHY CHOOSE US",
-      "headline": "Ascend to <span class=\"text-primary\">Excellence</span>",
-      "description": "At Apex Roofing & Solar, we take immense pride in providing top-notch service to our valued customers. Our team's dedication to quality craftsmanship and exceptional customer care sets us apart."
+      "headline": "What Sets Us <span class=\"text-primary\">Apart</span>",
+      "description": "When you're comparing remodeling contractors or builders in Amarillo, you need a team that's responsive, organized, and accountable. The Renov Team is known for fast turnarounds, clean work, and clear communication."
     },
     "features": [
       {
         "icon": "Award",
-        "title": "Quality Craftsmanship",
-        "description": "Our experienced team ensures top-quality workmanship on every project. We never cut corners and deliver results that stand the test of time."
+        "title": "Dedicated Project Coordination",
+        "description": "A structured approach to scheduling, trades coordination, and updates. You get a committed crew and a clear point of contact from start to finish."
       },
       {
-        "icon": "Handshake",
-        "title": "Exceptional Customer Care",
-        "description": "We prioritize customer satisfaction with every project. From consultation to completion, you'll experience unparalleled service every step of the way."
+        "icon": "MessageSquare",
+        "title": "Quick Response & Clear Communication",
+        "description": "We respond fast, keep you updated, and document scope changes and timelines so you always know what's happening next."
       },
       {
-        "icon": "FileText",
-        "title": "Insurance Claims Assistance",
-        "description": "Need help navigating your insurance claim? We assist you through the entire process to ensure you get the coverage you deserve."
+        "icon": "Globe",
+        "title": "Bilingual Support (English & Spanish)",
+        "description": "Clear communication for clients, partners, and crews—helpful on day one and critical throughout the project."
       },
       {
-        "icon": "DollarSign",
-        "title": "Competitive Retail Pricing",
-        "description": "Prefer retail pricing? We offer competitive rates with complete transparency. No hidden fees, no surprise charges — just honest pricing."
+        "icon": "Clock",
+        "title": "Scheduling That Fits Real Life",
+        "description": "We work with your availability for site visits, walkthroughs, and key decisions—especially important for occupied homes and operating businesses."
       },
       {
         "icon": "Shield",
-        "title": "Professional & Reliable",
-        "description": "Founded by Luis Hermocilla after years of seeing contractors overpromise and underdeliver. We do what we say and deliver what we promise."
+        "title": "Clean, Respectful Crews",
+        "description": "We protect the space, keep a tidy worksite, and clean up consistently—because professionalism shows in the details."
       },
       {
-        "icon": "Sun",
-        "title": "One-Stop Shop",
-        "description": "From roofing to solar, inspections to maintenance — we handle it all. No need to coordinate multiple contractors for your property needs."
+        "icon": "Check",
+        "title": "1-Year Workmanship Warranty",
+        "description": "We stand behind our work with a 1-year workmanship warranty, so you can move forward with confidence on qualifying projects."
       }
     ],
     "stats": [
       {
-        "value": "2023",
+        "value": "Nationwide",
         "suffix": "",
-        "label": "Established"
+        "label": "Service Area"
       },
       {
-        "value": "Dallas",
+        "value": "Amarillo",
         "suffix": "",
         "label": "Based In"
       },
@@ -465,21 +465,21 @@
     ],
     "cta": {
       "badge": "GET STARTED",
-      "title": "Experience the Apex <span class=\"\">Difference Today</span>",
-      "description": "Contact our team today for a free consultation. No obligation, just expert advice from your trusted roofing and solar partner.",
+      "title": "Ready to Start <span class=\"\">Your Project?</span>",
+      "description": "Prefer to call or text? Reach out to (806) 336-4242 or request a quote online for your free, no-obligation consultation.",
       "trustBadges": [
-        "Professional",
-        "Reliable",
-        "Trusted"
+        "Licensed",
+        "Bonded",
+        "Insured"
       ],
       "buttons": [
         {
-          "text": "Get Free Consultation",
+          "text": "Get Free Quote",
           "href": "#contact",
           "primary": true
         },
         {
-          "text": "Our Services",
+          "text": "View Services",
           "href": "#services",
           "primary": false
         }
@@ -494,58 +494,58 @@
     "projects": [
       {
         "number": "01",
-        "title": "Dallas Residential Shingle Roof",
+        "title": "Amarillo Whole-Home Remodel",
         "category": "Residential",
         "image": "portfolio1",
-        "location": "Dallas, TX",
+        "location": "Amarillo, TX",
         "year": "2025",
         "accent": "from-primary to-primary/80",
-        "scope": "Full Roof Replacement",
-        "desc": "Complete asphalt shingle roof replacement for a Dallas family home with upgraded architectural shingles and enhanced ventilation."
+        "scope": "Full Home Renovation",
+        "desc": "Complete transformation of a single-family home including kitchen, bathrooms, flooring, and open-concept living area."
       },
       {
         "number": "02",
-        "title": "Commercial Metal Roofing",
+        "title": "Medical Clinic Build-Out",
         "category": "Commercial",
         "image": "portfolio2",
-        "location": "Plano, TX",
+        "location": "Canyon, TX",
         "year": "2025",
         "accent": "from-primary to-primary/70",
-        "scope": "New Installation",
-        "desc": "Standing seam metal roof installation for a commercial warehouse, providing durability and energy efficiency for decades."
+        "scope": "Tenant Improvement",
+        "desc": "Professional medical clinic remodel with exam rooms, ADA-compliant updates, reception area, and modern finishes."
       },
       {
         "number": "03",
-        "title": "Solar Panel Integration",
-        "category": "Solar",
+        "title": "Storm Damage Roof Replacement",
+        "category": "Roofing",
         "image": "portfolio3",
-        "location": "Richardson, TX",
+        "location": "Hereford, TX",
         "year": "2024",
         "accent": "from-primary/90 to-primary/60",
-        "scope": "Solar Installation",
-        "desc": "Seamless solar panel installation integrated with existing roofing system for maximum energy savings and curb appeal."
+        "scope": "Insurance Claim Repair",
+        "desc": "Complete tear-off and re-roof after severe hail damage, including insurance claim documentation and support."
       },
       {
         "number": "04",
-        "title": "Storm Damage Restoration",
-        "category": "Repair",
+        "title": "Apartment Complex Renovation",
+        "category": "Multifamily",
         "image": "portfolio4",
-        "location": "Garland, TX",
+        "location": "Bushland, TX",
         "year": "2025",
         "accent": "from-primary to-primary/80",
-        "scope": "Insurance Claim Repair",
-        "desc": "Complete storm damage restoration including insurance claim assistance, roof replacement, and gutter installation."
+        "scope": "Multi-Unit Upgrade",
+        "desc": "Unit upgrades and common area improvements across an apartment complex, managed with minimal tenant disruption."
       },
       {
         "number": "05",
-        "title": "Flat Roof Commercial",
+        "title": "Restaurant Remodeling",
         "category": "Commercial",
         "image": "portfolio5",
-        "location": "Mesquite, TX",
+        "location": "Dumas, TX",
         "year": "2024",
         "accent": "from-primary/80 to-primary/60",
-        "scope": "Flat Roof System",
-        "desc": "TPO flat roofing system installation for a commercial retail building with enhanced insulation and waterproofing."
+        "scope": "Front & Back of House",
+        "desc": "Complete restaurant update including dining area refresh, kitchen improvements, and durable surface installations."
       }
     ],
     "button": {
@@ -557,8 +557,8 @@
     "section": {
       "badge": "Client Testimonials",
       "headline": "What Our Customers Say",
-      "description": "Hear from residential and commercial clients who have experienced the Apex Roofing & Solar difference",
-      "featured": "Trusted Roofing Partner in Dallas, TX"
+      "description": "Hear from residential and commercial clients who have experienced The Renov Team difference in Amarillo and beyond.",
+      "featured": "Trusted General Contractor in Amarillo, TX"
     },
     "testimonials": [
       {
@@ -567,7 +567,7 @@
         "position": "Homeowner",
         "company": "Residential Client",
         "avatar": "RJ",
-        "text": "Apex Roofing & Solar replaced our entire roof and did an amazing job. Luis and his team were professional, on time, and the quality of work exceeded our expectations. Highly recommend!"
+        "text": "The Renov Team remodeled our kitchen and bathroom and did an amazing job. Jose and his team were professional, on time, and the quality of work exceeded our expectations. Highly recommend!"
       },
       {
         "id": 2,
@@ -575,15 +575,15 @@
         "position": "Business Owner",
         "company": "Commercial Client",
         "avatar": "MS",
-        "text": "We needed a flat roof for our retail store and Apex delivered. They handled everything from start to finish, including helping us with our insurance claim. True professionals."
+        "text": "We needed a full office build-out for our practice. The Renov Team handled everything from start to finish, including coordinating the inspections. True professionals who deliver."
       },
       {
         "id": 3,
         "name": "David T.",
         "position": "Property Manager",
-        "company": "Commercial Client",
+        "company": "Multifamily Client",
         "avatar": "DT",
-        "text": "As a property manager, I need contractors I can trust. Apex Roofing & Solar has been reliable, transparent, and their workmanship is top-tier. They're my go-to roofing partner."
+        "text": "As a property manager, I need contractors I can trust. The Renov Team has been reliable, transparent, and their workmanship is top-tier. They're my go-to for turnover cleanings and renovations."
       },
       {
         "id": 4,
@@ -591,40 +591,40 @@
         "position": "Homeowner",
         "company": "Residential Client",
         "avatar": "JK",
-        "text": "We had solar panels installed along with a roof inspection. Apex handled both seamlessly. It was so convenient working with one company for everything. Great experience!"
+        "text": "We had storm damage and needed a new roof. The Renov Team handled the insurance claim process seamlessly and the new roof looks fantastic. Great communication throughout!"
       },
       {
         "id": 5,
-        "name": "Luis Hermocilla",
-        "position": "Owner",
-        "company": "Apex Roofing & Solar",
-        "avatar": "LH",
-        "text": "I founded Apex Roofing & Solar because I was tired of seeing contractors overpromise and underdeliver. Our commitment is simple: quality craftsmanship, exceptional care, and honest service every time."
+        "name": "Jose Mata",
+        "position": "Founder",
+        "company": "The Renov Team",
+        "avatar": "JM",
+        "text": "We founded The Renov Team with a commitment to excellence, transparency, and organization. Our goal is to provide dependable results, consistent updates, and professional project management from start to finish."
       }
     ],
     "videos": [
       {
         "id": "v1",
         "videoId": "dQw4w9WgXcQ",
-        "title": "Residential Roof Replacement",
+        "title": "Residential Kitchen Remodel",
         "name": "Robert J."
       },
       {
         "id": "v2",
         "videoId": "dQw4w9WgXcQ",
-        "title": "Commercial Flat Roof Project",
+        "title": "Commercial Office Build-Out",
         "name": "Maria S."
       },
       {
         "id": "v3",
         "videoId": "dQw4w9WgXcQ",
-        "title": "Solar Panel Installation",
+        "title": "Roof Replacement Project",
         "name": "Jennifer K."
       },
       {
         "id": "v4",
         "videoId": "dQw4w9WgXcQ",
-        "title": "Emergency Roof Repair",
+        "title": "Apartment Turnover Cleaning",
         "name": "David T."
       }
     ],
@@ -638,7 +638,7 @@
     "section": {
       "badge": "Knowledge Base",
       "headline": "Frequently Asked Questions",
-      "description": "Expert answers to common questions about roofing, solar, inspections, and our services."
+      "description": "Expert answers to common questions about remodeling, construction, roofing, and our services."
     },
     "categories": [
       {
@@ -647,67 +647,131 @@
         "icon": null
       },
       {
-        "id": "roofing",
-        "label": "Roofing",
+        "id": "remodeling",
+        "label": "Remodeling",
         "icon": "Home"
       },
       {
-        "id": "solar",
-        "label": "Solar",
-        "icon": "Sun"
+        "id": "construction",
+        "label": "Construction",
+        "icon": "Hammer"
       },
       {
-        "id": "insurance",
-        "label": "Insurance",
+        "id": "roofing",
+        "label": "Roofing",
         "icon": "Shield"
       },
       {
-        "id": "maintenance",
-        "label": "Maintenance",
-        "icon": "Wrench"
+        "id": "janitorial",
+        "label": "Janitorial",
+        "icon": "Droplets"
       }
     ],
     "items": [
       {
         "id": 1,
-        "category": "roofing",
-        "question": "What roofing services do you offer?",
-        "answer": "Apex Roofing & Solar offers a comprehensive range of roofing services including roof inspections, repairs, complete replacements, shingle roofing, metal roofing, and flat roofing installations. We also provide gutter services, skylight installation, and attic insulation to enhance your roof's functionality and longevity.",
+        "category": "remodeling",
+        "question": "What remodeling services do you offer?",
+        "answer": "The Renov Team offers comprehensive remodeling services including kitchen remodeling, bathroom remodeling, whole-home remodels, room additions, and commercial build-outs. We handle everything from design coordination to final punch-list items.",
         "metadata": [
           {
             "label": "Residential",
-            "value": "Shingle, metal, flat"
+            "value": "Kitchen, bath, whole-home"
           },
           {
             "label": "Commercial",
-            "value": "All systems available"
+            "value": "Tenant improvements, build-outs"
           }
         ]
       },
       {
         "id": 2,
-        "category": "solar",
-        "question": "Do you handle solar panel installation and removal?",
-        "answer": "Yes! We are your one-stop shop for solar panel services. Whether you need panels installed on a new or existing roof, or need them removed for roof work, our team handles it all professionally and efficiently.",
+        "category": "construction",
+        "question": "Do you handle new construction projects?",
+        "answer": "Yes! We provide general contracting for new construction with organized scheduling, trade coordination, and consistent progress updates. This includes custom home builds, commercial new builds, and multifamily construction for qualified projects nationwide.",
         "metadata": [
           {
-            "label": "Installation",
-            "value": "Full service"
+            "label": "New Builds",
+            "value": "Custom homes, commercial"
           },
           {
-            "label": "Removal",
-            "value": "Safe & professional"
+            "label": "Service Area",
+            "value": "Nationwide"
           }
         ]
       },
       {
         "id": 3,
-        "category": "insurance",
-        "question": "Can you help with insurance claims?",
-        "answer": "Absolutely. We assist homeowners and business owners with the insurance claim process. Whether you're dealing with storm damage, hail, or other covered events, we help document the damage, communicate with your insurance provider, and ensure you receive the coverage you deserve.",
+        "category": "roofing",
+        "question": "What roofing services are available?",
+        "answer": "We provide reliable roofing for homeowners and property managers, including roof repair, full roof replacement, and storm damage roofing. We can assist with insurance claim documentation and ensure a clean, professional install.",
         "metadata": [
           {
-            "label": "Claim assistance",
+            "label": "Repair",
+            "value": "Leaks, wind, flashing"
+          },
+          {
+            "label": "Replacement",
+            "value": "Full tear-off, re-roofing"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "category": "remodeling",
+        "question": "How long does a kitchen remodel take?",
+        "answer": "A typical kitchen remodel takes 4-8 weeks depending on the scope, material availability, and whether layout changes or structural work is involved. We provide a clear timeline during your free quote so you know exactly what to expect.",
+        "metadata": [
+          {
+            "label": "Typical Duration",
+            "value": "4-8 weeks"
+          },
+          {
+            "label": "Depends On",
+            "value": "Scope, materials, layout"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "category": "janitorial",
+        "question": "What janitorial services do you offer?",
+        "answer": "We offer dependable janitorial services including office cleaning, apartment turnover cleaning, post-construction cleaning, and facility cleaning. Our scheduled services protect your reputation and keep spaces ready for customers, tenants, and inspections.",
+        "metadata": [
+          {
+            "label": "Services",
+            "value": "Office, turnover, post-construction"
+          },
+          {
+            "label": "Frequency",
+            "value": "Scheduled or one-time"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "category": "remodeling",
+        "question": "Are you licensed and insured?",
+        "answer": "Yes, The Renov Team is a licensed, bonded, and insured general contractor. We operate with full coverage and compliance, giving you peace of mind on every project.",
+        "metadata": [
+          {
+            "label": "Status",
+            "value": "Licensed, Bonded, Insured"
+          },
+          {
+            "label": "Coverage",
+            "value": "Full compliance"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "category": "construction",
+        "question": "Do you work with insurance claims?",
+        "answer": "Absolutely. We assist homeowners and business owners with the insurance claim process for storm damage, fire, water, and other covered events. We help document damage, communicate with adjusters, and ensure you receive the coverage you deserve.",
+        "metadata": [
+          {
+            "label": "Claim Assistance",
             "value": "Full support"
           },
           {
@@ -717,94 +781,26 @@
         ]
       },
       {
-        "id": 4,
-        "category": "roofing",
-        "question": "How long does a roof replacement take?",
-        "answer": "Most residential roof replacements are completed within one to three days, depending on the size, material type, and weather conditions. Commercial projects may take longer. We provide a clear timeline during your free consultation so you know exactly what to expect.",
-        "metadata": [
-          {
-            "label": "Residential",
-            "value": "1-3 days typically"
-          },
-          {
-            "label": "Commercial",
-            "value": "Project dependent"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "category": "maintenance",
-        "question": "What does a roof tune-up include?",
-        "answer": "Our roof tune-up service includes sealing all accessories and exposed nail heads, gutter cleaning, and roof algae cleaning. Regular maintenance extends the life of your roof and prevents minor issues from becoming major problems.",
-        "metadata": [
-          {
-            "label": "Tune-up includes",
-            "value": "Sealing, cleaning, inspection"
-          },
-          {
-            "label": "Frequency",
-            "value": "As needed"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "category": "roofing",
-        "question": "What is included in a roof inspection?",
-        "answer": "Our thorough roof inspection includes assessment of your roof, gutters, skylights, chimneys, and surrounding property. We identify potential issues, document findings, and provide recommendations to protect your investment.",
-        "metadata": [
-          {
-            "label": "Areas inspected",
-            "value": "Roof, gutters, skylights, chimney"
-          },
-          {
-            "label": "Outcome",
-            "value": "Detailed report"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "category": "roofing",
-        "question": "What roofing materials do you work with?",
-        "answer": "We specialize in asphalt shingle roofing, metal roofing, and flat roofing systems including TPO and EPDM. During your consultation, we'll help you choose the best material based on your budget, property type, and long-term goals.",
-        "metadata": [
-          {
-            "label": "Shingle",
-            "value": "Asphalt, architectural"
-          },
-          {
-            "label": "Metal",
-            "value": "Standing seam, panels"
-          },
-          {
-            "label": "Flat",
-            "value": "TPO, EPDM"
-          }
-        ]
-      },
-      {
         "id": 8,
-        "category": "maintenance",
-        "question": "Do you offer gutter cleaning services?",
-        "answer": "Yes, gutter cleaning is part of our maintenance services. Clean gutters are essential for proper water drainage and protecting your roof and foundation from water damage.",
+        "category": "janitorial",
+        "question": "What is post-construction cleaning?",
+        "answer": "Post-construction cleaning is a thorough, detail-oriented cleaning service performed after remodeling or construction work. It includes dust removal, surface wiping, debris cleanup, and final detail cleaning to make the space move-in ready.",
         "metadata": [
           {
-            "label": "Service",
-            "value": "Gutter cleaning available"
+            "label": "Includes",
+            "value": "Dust removal, wipe-down"
           },
           {
-            "label": "Frequency",
-            "value": "Recommended seasonally"
+            "label": "Purpose",
+            "value": "Move-in ready finish"
           }
         ]
       },
       {
         "id": 9,
-        "category": "roofing",
+        "category": "remodeling",
         "question": "Do you offer free consultations?",
-        "answer": "Yes! We offer free consultations to assess your roofing or solar needs. Contact us by phone at (469) 396-4022 or email Luis@apexroofingandsolar.com to schedule yours today.",
+        "answer": "Yes! We offer free quotes and consultations to assess your remodeling, construction, or roofing needs. Contact us by phone at (806) 336-4242 or email info@therenovteam.com to get started.",
         "metadata": [
           {
             "label": "Consultation",
@@ -818,24 +814,24 @@
       },
       {
         "id": 10,
-        "category": "insurance",
-        "question": "Do you work with retail pricing or only insurance claims?",
-        "answer": "We offer both! Whether you prefer to use your insurance coverage or prefer our competitive retail pricing, we have you covered. We provide transparent pricing with no hidden fees regardless of which option you choose.",
+        "category": "construction",
+        "question": "What warranty do you offer?",
+        "answer": "We stand behind our work with a 1-year workmanship warranty on qualifying construction projects. Coverage applies to workmanship-related defects when materials and installation meet contract standards. Terms and eligibility are detailed in your contract.",
         "metadata": [
           {
-            "label": "Retail pricing",
-            "value": "Competitive & transparent"
+            "label": "Warranty",
+            "value": "1-Year Workmanship"
           },
           {
-            "label": "Insurance claims",
-            "value": "Full assistance provided"
+            "label": "Applies To",
+            "value": "Qualifying projects"
           }
         ]
       }
     ],
     "knowledgeCard": {
       "title": "Still Have Questions?",
-      "description": "Our roofing and solar experts are ready to help with your specific project needs.",
+      "description": "Our remodeling and construction experts are ready to help with your specific project needs.",
       "buttonText": "Contact Our Team",
       "buttonLink": "#contact"
     }
@@ -843,44 +839,44 @@
   "quote": {
     "section": {
       "badge": "GET STARTED",
-      "headline": "Request Your <span class=\"font-black text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary to-primary/80\">Free Consultation</span>",
-      "description": "Let our skilled team know how we can assist you and anticipate exceptional service every step of the way. Choose the best way to stay in touch with us."
+      "headline": "Request Your <span class=\"font-black text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary to-primary/80\">Free Quote Today</span>",
+      "description": "Share your project details and our team will review your information, align expectations, and provide professional guidance every step of the way."
     },
     "services": [
       {
         "id": 1,
-        "title": "Roof Inspection",
-        "desc": "Thorough property assessment",
+        "title": "Residential Remodeling",
+        "desc": "Kitchens, bathrooms, whole-home",
         "icon": "⌗"
       },
       {
         "id": 2,
-        "title": "Roof Replacement",
-        "desc": "Full roof installation",
+        "title": "Commercial Remodeling",
+        "desc": "Offices, retail, medical spaces",
         "icon": "⎔"
       },
       {
         "id": 3,
-        "title": "Solar Panel Services",
-        "desc": "Installation & removal",
+        "title": "New Construction",
+        "desc": "Custom builds & ground-up projects",
         "icon": "⌖"
       },
       {
         "id": 4,
-        "title": "Roof Maintenance",
-        "desc": "Tune-ups & cleaning",
+        "title": "Roofing Services",
+        "desc": "Repair, replacement, storm damage",
         "icon": "⌘"
       },
       {
         "id": 5,
-        "title": "Gutter Services",
-        "desc": "Cleaning & installation",
+        "title": "Janitorial & Cleaning",
+        "desc": "Commercial, turnover, post-construction",
         "icon": "⚡"
       },
       {
         "id": 6,
         "title": "Other Services",
-        "desc": "Skylights, insulation & more",
+        "desc": "Flooring, painting, drywall & more",
         "icon": "◈"
       }
     ],
@@ -894,16 +890,16 @@
         "label": "Commercial"
       },
       {
-        "value": "solar",
-        "label": "Solar Services"
+        "value": "multifamily",
+        "label": "Multifamily"
       },
       {
-        "value": "inspection",
-        "label": "Inspection Only"
+        "value": "newconstruction",
+        "label": "New Construction"
       },
       {
-        "value": "maintenance",
-        "label": "Maintenance & Tune-Up"
+        "value": "roofing",
+        "label": "Roofing Only"
       }
     ],
     "timelines": [
@@ -913,7 +909,7 @@
       },
       {
         "value": "standard",
-        "label": "Standard (1-4 weeks)"
+        "label": "Standard (2-4 weeks)"
       },
       {
         "value": "planned",
@@ -924,139 +920,139 @@
         "label": "Future Project (3+ months)"
       }
     ],
-    "email": "Luis@apexroofingandsolar.com",
+    "email": "info@therenovteam.com",
     "success": {
-      "title": "Consultation Request Received",
-      "message": "Your inquiry has been sent to our team at Apex Roofing & Solar.",
-      "response": "We'll respond promptly to schedule your free consultation.",
+      "title": "Quote Request Received",
+      "message": "Your project details have been sent to our team at The Renov Team.",
+      "response": "We'll respond promptly to schedule your free consultation and provide project guidance.",
       "buttonText": "Close"
     }
   },
   "footer": {
     "company": {
-      "name": "Apex Roofing & Solar",
-      "tagline": "ASCEND TO EXCELLENCE",
-      "description": "Expert roofing and solar solutions for residential and commercial properties. Founded in Dallas, Texas, with a commitment to quality craftsmanship and exceptional customer care."
+      "name": "The Renov Team LLC",
+      "tagline": "NATIONWIDE GENERAL CONTRACTOR",
+      "description": "Licensed, bonded, and insured remodeling and construction contractors in Amarillo, TX. Specializing in residential, commercial, and multi-unit projects with professional execution and clear communication."
     },
     "services": {
       "title": "Our Services",
       "main": [
         {
-          "label": "Roof Inspections",
-          "href": "/roof-inspection",
-          "icon": "Search"
-        },
-        {
-          "label": "Roof Replacement",
-          "href": "/roof-replacement",
+          "label": "Residential Remodeling",
+          "href": "/residential-remodeling",
           "icon": "Home"
         },
         {
-          "label": "Shingle Roofing",
-          "href": "/shingle-roofing",
-          "icon": "Home"
-        },
-        {
-          "label": "Metal Roofing",
-          "href": "/metal-roofing",
-          "icon": "Hammer"
-        },
-        {
-          "label": "Flat Roofing",
-          "href": "/flat-roofing",
+          "label": "Commercial Remodeling",
+          "href": "/commercial-remodeling",
           "icon": "Building2"
         },
         {
-          "label": "Solar Panel Services",
-          "href": "/solar",
-          "icon": "Sun"
+          "label": "New Construction",
+          "href": "/new-construction",
+          "icon": "Hammer"
         },
         {
-          "label": "Roof Maintenance",
-          "href": "/maintenance",
-          "icon": "Wrench"
+          "label": "Roofing Services",
+          "href": "/roofing",
+          "icon": "Shield"
         },
         {
-          "label": "Gutter Services",
-          "href": "/gutter-services",
+          "label": "Janitorial Services",
+          "href": "/janitorial",
           "icon": "Droplets"
         },
         {
-          "label": "Skylight Installation",
-          "href": "/skylights",
-          "icon": "CloudSun"
+          "label": "Demo & Haul-Off",
+          "href": "/demo-haul-off",
+          "icon": "Wrench"
         },
         {
-          "label": "Attic Insulation",
-          "href": "/insulation",
-          "icon": "Thermometer"
+          "label": "Framing & Carpentry",
+          "href": "/framing-carpentry",
+          "icon": "Tool"
+        },
+        {
+          "label": "Drywall & Texture",
+          "href": "/drywall-texture",
+          "icon": "Layers"
+        },
+        {
+          "label": "Painting Services",
+          "href": "/painting",
+          "icon": "Palette"
+        },
+        {
+          "label": "Flooring & Tile",
+          "href": "/flooring-tile",
+          "icon": "Grid"
         }
       ],
       "materials": {
         "title": "Service Areas",
         "items": [
           {
-            "label": "Dallas, TX",
-            "href": "/dallas"
+            "label": "Amarillo, TX",
+            "href": "/amarillo"
           },
           {
-            "label": "Plano, TX",
-            "href": "/plano"
+            "label": "Canyon, TX",
+            "href": "/canyon"
           },
           {
-            "label": "Richardson, TX",
-            "href": "/richardson"
+            "label": "Hereford, TX",
+            "href": "/hereford"
           },
           {
-            "label": "Garland, TX",
-            "href": "/garland"
+            "label": "Dumas, TX",
+            "href": "/dumas"
           }
         ]
       }
     },
     "contact": {
       "title": "Contact Us",
-      "email": "Luis@apexroofingandsolar.com",
-      "phone": "+1 (469) 396-4022",
-      "address": "695 Main St Ste 400, Lavon, Texas 75166",
+      "email": "info@therenovteam.com",
+      "phone": "+1 (806) 336-4242",
+      "address": "4604 Gem Lake Rd, Amarillo, Texas 79106",
       "emergency": "",
-      "areas": "Dallas • Plano • Richardson • Garland • Mesquite • Lavon & Surrounding Texas Communities"
+      "areas": "Texas Panhandle & Nationwide Projects"
     },
     "certifications": [
-      {
-        "cert": "Founded",
-        "number": "2023",
-        "icon": "Calendar"
-      },
-      {
-        "cert": "Headquarters",
-        "number": "Dallas, TX",
-        "icon": "MapPin"
-      },
       {
         "cert": "Licensed",
         "number": "Texas",
         "icon": "Warranty"
       },
       {
-        "cert": "Insured",
+        "cert": "Bonded",
         "number": "Full Coverage",
         "icon": "Shield"
       },
       {
+        "cert": "Insured",
+        "number": "Full Coverage",
+        "icon": "Check"
+      },
+      {
+        "cert": "MBE",
+        "number": "Certified",
+        "icon": "Award"
+      },
+      {
         "cert": "Free",
-        "number": "Consultation",
+        "number": "Quote",
         "icon": "MessageSquare"
       },
       {
-        "cert": "Insurance",
-        "number": "Claim Assistance",
+        "cert": "1-Year",
+        "number": "Warranty",
         "icon": "FileText"
       }
     ],
     "quickLinks": [
       {
-        "label": "Free Consultation",
+        "label": "Free Quote",
         "href": "#contact",
         "icon": "Phone"
       },
@@ -1075,43 +1071,63 @@
       {
         "platform": "Email",
         "icon": "Mail",
-        "href": "mailto:Luis@apexroofingandsolar.com"
+        "href": "mailto:info@therenovteam.com"
       },
       {
         "platform": "Phone",
         "icon": "Phone",
-        "href": "tel:+14693964022"
+        "href": "tel:+18063364242"
       },
       {
-        "platform": "Google",
-        "icon": "Star",
+        "platform": "Facebook",
+        "icon": "Facebook",
+        "href": "#"
+      },
+      {
+        "platform": "Instagram",
+        "icon": "Instagram",
+        "href": "#"
+      },
+      {
+        "platform": "LinkedIn",
+        "icon": "Linkedin",
+        "href": "#"
+      },
+      {
+        "platform": "YouTube",
+        "icon": "Youtube",
+        "href": "#"
+      },
+      {
+        "platform": "TikTok",
+        "icon": "Music",
         "href": "#"
       }
     ],
     "bottom": {
-      "copyright": "© 2026 Apex Roofing & Solar",
+      "copyright": "© 2026 The Renov Team LLC",
       "rights": "All rights reserved",
       "links": [
         {
-          "label": "Privacy",
+          "label": "Privacy Policy",
           "href": "/privacy"
         },
         {
-          "label": "Terms",
+          "label": "Terms & Conditions",
           "href": "/terms"
         },
         {
-          "label": "Sitemap",
-          "href": "/sitemap"
+          "label": "Accessibility",
+          "href": "/accessibility"
         }
       ],
-      "tagline": "ASCEND TO EXCELLENCE"
+      "tagline": "NATIONWIDE GENERAL CONTRACTOR"
     },
     "marquee": {
       "texts": [
-        "ASCEND TO EXCELLENCE",
-        "ESTABLISHED 2023",
-        "QUALITY CRAFTSMANSHIP • EXCEPTIONAL CARE"
+        "NATIONWIDE GENERAL CONTRACTOR",
+        "LICENSED • BONDED • INSURED",
+        "REMODELING • CONSTRUCTION • ROOFING • JANITORIAL"
       ]
     }
   },
@@ -1119,27 +1135,27 @@
     "section": {
       "badge": "OUR LEADERSHIP",
       "headline": "Committed to <span class=\"text-primary\">Excellence</span>",
-      "description": "At Apex Roofing & Solar, our leadership is driven by a singular mission: to provide the highest quality roofing and solar solutions with integrity and transparency."
+      "description": "At The Renov Team, our leadership is driven by a singular mission: to deliver remodeling and construction projects with excellence, transparency, and organization."
     },
     "ceo": {
-      "name": "Luis Hermocilla",
+      "name": "Jose Mata",
       "title": "OWNER & FOUNDER",
       "quotes": [
-        "I founded Apex Roofing & Solar because I was tired of seeing contractors overpromise and underdeliver. Our commitment is simple: quality craftsmanship, exceptional care, and honest service every time."
+        "We founded The Renov Team with a commitment to excellence, transparency, and organization. Our goal is to provide dependable results, consistent updates, and professional project management from start to finish."
       ],
       "description": [
-        "After working in the roofing industry for several years, Luis created Apex Roofing & Solar with a mission to be different. He saw a need for a company that prioritizes quality and customer trust above all else.",
-        "Based in Dallas, Texas, Luis leads a team dedicated to providing top-notch service to every homeowner and business owner we serve."
+        "Jose Mata developed his passion for remodeling through hands-on experience on real job sites. The company began with small renovation projects and grew into a nationwide operation focused on larger, professionally managed remodels and construction work.",
+        "Based in Amarillo, Texas, Jose leads a team dedicated to providing skilled trades, fast response, and clear communication to every homeowner and business owner we serve."
       ],
       "social": {
         "linkedin": "#",
-        "email": "Luis@apexroofingandsolar.com"
+        "email": "info@therenovteam.com"
       },
       "badges": {
         "top": "Industry Expert",
         "bottom": "Customer Focused"
       },
-      "alt": "Luis Hermocilla - Owner of Apex Roofing & Solar"
+      "alt": "Jose Mata - Owner of The Renov Team"
     }
   }
 }

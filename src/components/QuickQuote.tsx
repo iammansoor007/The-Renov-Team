@@ -37,7 +37,7 @@ const QuickQuote = () => {
         setIsSubmitting(true);
 
         const emailContent = `
-🏠 NEW QUICK QUOTE REQUEST - Apex Roofing & Solar
+🏠 NEW QUICK QUOTE REQUEST - The Renov Team
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -61,7 +61,7 @@ ${formData.message}
 
         try {
             try {
-                const response = await fetch('https://formsubmit.co/ajax/Luis@apexroofingandsolar.com', {
+                const response = await fetch('https://formsubmit.co/ajax/info@therenovteam.com', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
@@ -87,13 +87,13 @@ ${formData.message}
                 console.log('FormSubmit failed, using mailto fallback');
             }
 
-            const mailtoLink = `mailto:Luis@apexroofingandsolar.com?subject=🏠 Quick Quote - ${formData.name}&body=${encodeURIComponent(emailContent)}`;
+            const mailtoLink = `mailto:info@therenovteam.com?subject=🏠 Quick Quote - ${formData.name}&body=${encodeURIComponent(emailContent)}`;
             window.location.href = mailtoLink;
             showSuccess();
 
         } catch (error) {
             console.error('Submission error:', error);
-            alert('Please email us directly at Luis@apexroofingandsolar.com');
+            alert('Please email us directly at info@therenovteam.com');
         } finally {
             setIsSubmitting(false);
         }

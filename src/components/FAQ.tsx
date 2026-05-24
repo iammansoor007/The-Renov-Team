@@ -12,7 +12,7 @@ import {
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import completeData from "../src/data/completeData.json";
-import vectorimage from '../assets/faqvector.png'
+import vectorimage from '../assets/therenovvector.png'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -647,29 +647,23 @@ const KnowledgeCard = () => {
     <div className="relative mt-16 md:mt-24 lg:mt-32">
       {/* CTA Container */}
       <div className="relative rounded-3xl overflow-hidden">
-        {/* Cinematic Background Layer */}
+        {/* Luxury Mahogany-to-Amber-to-Gold Metallic Gradient Background */}
         <div
           className="absolute inset-0"
           style={{
-            background: "linear-gradient(145deg, #450505 0%, #7c0a0a 50%, #450505 100%)"
+            background: "linear-gradient(135deg, #25140b 0%, #683a12 50%, #f7b718 100%)",
+            boxShadow: "0 25px 60px rgba(104,58,18,0.25)"
           }}
         />
 
         {/* Technical Grid Pattern */}
         <div
-          className="absolute inset-0 opacity-[0.15]"
+          className="absolute inset-0 opacity-[0.08]"
           style={{
-            backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
-            backgroundSize: '40px 40px'
+            backgroundImage: `linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)`,
+            backgroundSize: '45px 45px'
           }}
         />
-
-        {/* Ambient Glow Effects */}
-        <div className="hidden md:block absolute right-[10%] top-[10%] w-[400px] h-[400px] bg-white/5 blur-[140px] rounded-full pointer-events-none" />
-        <div className="hidden md:block absolute left-[5%] bottom-[20%] w-[250px] h-[250px] bg-black/40 blur-[100px] rounded-full pointer-events-none" />
-
-        {/* Vignette Overlay */}
-        <div className="absolute inset-0 rounded-3xl bg-[radial-gradient(circle,transparent_40%,rgba(0,0,0,0.6))]" />
 
         {/* Main Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-12 md:py-16 lg:py-20">
@@ -744,15 +738,9 @@ const KnowledgeCard = () => {
             {/* Right Column - Floating FAQ Vector */}
             <div className="relative">
               <motion.div
-                animate={{
-                  y: [0, -8, 0],
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-                className="absolute  bottom-[-47rem] w-[115%] lg:w-[125%]"
+                animate={{ y: [0, -8, 0] }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute bottom-[-47rem] w-[105%] lg:w-[100%]"
                 style={{ right: '1%' }}
               >
                 <img

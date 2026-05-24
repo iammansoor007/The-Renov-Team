@@ -3,8 +3,8 @@ import {
   motion,
   AnimatePresence,
 } from "framer-motion";
-import { 
-  ArrowRight, 
+import {
+  ArrowRight,
   Palette,
   CheckCircle2,
   MapPin,
@@ -17,7 +17,7 @@ import commercialRoof from "@/assets/portfolio-2.jpg";
 import roofRepair from "@/assets/portfolio-3.jpg";
 import solarInstallation from "@/assets/portfolio-4.jpg";
 import flatRoof from "@/assets/portfolio-5.jpg";
-import orrRoofing from "@/assets/orrroofing4.jpg";
+import orrRoofing from "@/assets/owner.png";
 
 const projectImages: Record<string, string> = {
   portfolio1: residentialRoof,
@@ -30,7 +30,7 @@ const projectImages: Record<string, string> = {
 
 const MasonryCard = forwardRef<HTMLDivElement, { project: any; index: number }>(({ project, index }, ref) => {
   const [isHovered, setIsHovered] = useState(false);
-  
+
   // Varied heights for masonry feel
   const isTall = index % 3 === 0;
 
@@ -56,7 +56,7 @@ const MasonryCard = forwardRef<HTMLDivElement, { project: any; index: number }>(
         />
 
         {/* Artistic Brush Stroke Mask Overlay on Hover */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: isHovered ? 1 : 0 }}
           className="absolute inset-0 bg-primary/20 backdrop-blur-[2px] flex items-center justify-center p-8 pointer-events-none"
@@ -82,7 +82,7 @@ const MasonryCard = forwardRef<HTMLDivElement, { project: any; index: number }>(
           </div>
         </motion.div>
       </div>
-      
+
       {/* Content Area - Properly positioned below the image */}
       <div className="p-5 md:p-8 border-x border-b border-border bg-card">
         <div className="flex flex-wrap items-center gap-2 md:gap-3 text-primary font-bold text-[9px] md:text-[10px] uppercase tracking-[0.2em] mb-3">
@@ -91,11 +91,11 @@ const MasonryCard = forwardRef<HTMLDivElement, { project: any; index: number }>(
           <span className="text-muted-foreground/30 px-1 md:px-2">/</span>
           {project.year}
         </div>
-        
+
         <h3 className="text-xl md:text-2xl font-black text-foreground uppercase italic tracking-tighter leading-none mb-3 md:mb-4 group-hover:text-primary transition-colors">
           {project.title}
         </h3>
-        
+
         <p className="text-muted-foreground text-[12px] md:text-sm leading-relaxed line-clamp-2 mb-4 md:mb-6">
           {project.desc}
         </p>
@@ -122,7 +122,7 @@ const Portfolio = () => {
 
   const filteredProjects = useMemo(() => {
     if (activeTab === "All") return projects;
-    return projects.filter(p => 
+    return projects.filter(p =>
       p.category.toLowerCase().includes(activeTab.toLowerCase())
     );
   }, [activeTab, projects]);
@@ -151,28 +151,27 @@ const Portfolio = () => {
                   {section.badge}
                 </span>
               </motion.div>
-              <h2 
+              <h2
                 className="text-4xl sm:text-5xl md:text-7xl font-black text-foreground uppercase tracking-tighter leading-[0.9] md:leading-none"
                 dangerouslySetInnerHTML={{ __html: section.headline }}
               />
             </div>
           </div>
-          
+
           {/* Minimalist Tab Navigation */}
           <div className="flex flex-wrap justify-center gap-6 md:gap-10">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveTab(cat)}
-                className={`text-[11px] font-black uppercase tracking-[0.3em] transition-all relative py-2 ${
-                  activeTab === cat 
-                  ? "text-primary" 
+                className={`text-[11px] font-black uppercase tracking-[0.3em] transition-all relative py-2 ${activeTab === cat
+                  ? "text-primary"
                   : "text-muted-foreground hover:text-foreground"
-                }`}
+                  }`}
               >
                 {cat}
                 {activeTab === cat && (
-                  <motion.div 
+                  <motion.div
                     layoutId="activeTab"
                     className="absolute bottom-0 left-0 w-full h-0.5 bg-primary"
                   />
@@ -186,10 +185,10 @@ const Portfolio = () => {
         <div className="columns-1 md:columns-2 lg:columns-3 gap-8">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project, idx) => (
-              <MasonryCard 
-                key={project.number} 
-                project={project} 
-                index={idx} 
+              <MasonryCard
+                key={project.number}
+                project={project}
+                index={idx}
               />
             ))}
           </AnimatePresence>

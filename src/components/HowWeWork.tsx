@@ -10,7 +10,7 @@ import {
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import completeData from "../src/data/completeData.json";
-import vectorimage2 from '../assets/ctavector.png'
+import vectorimage2 from '../assets/therenovvector.png'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -519,13 +519,14 @@ const StatCounter = ({
   delay?: number;
 }) => {
   const ref = useRef(null);
-  const [displayValue, setDisplayValue] = useState(0);
+  const numericValue = parseInt(value);
+  const isNumeric = !isNaN(numericValue);
+  const [displayValue, setDisplayValue] = useState<number | string>(isNumeric ? 0 : value);
   const [isHovered, setIsHovered] = useState(false);
   const inView = useInView(ref, { once: true, margin: "0px" });
-  const numericValue = parseInt(value);
 
   useEffect(() => {
-    if (!inView) return;
+    if (!inView || !isNumeric) return;
 
     let startTime: number;
     const duration = 1200;
@@ -543,7 +544,7 @@ const StatCounter = ({
     };
 
     requestAnimationFrame(animate);
-  }, [inView, numericValue]);
+  }, [inView, numericValue, isNumeric]);
 
   return (
     <motion.div
@@ -608,29 +609,23 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
     <div className="relative mt-16 md:mt-24 lg:mt-32">
       {/* CTA Container */}
       <div className="relative rounded-3xl overflow-hidden">
-        {/* Cinematic Background Layer */}
+        {/* Luxury Mahogany-to-Amber-to-Gold Metallic Gradient Background */}
         <div
           className="absolute inset-0"
-          style={{
-            background: "linear-gradient(145deg, #450505 0%, #7c0a0a 50%, #450505 100%)"
-          }}
-        />
+            style={{
+              background: "linear-gradient(135deg, #25140b 0%, #683a12 50%, #f7b718 100%)",
+              boxShadow: "0 25px 60px rgba(104,58,18,0.25)"
+            }}
+          />
 
-        {/* Technical Grid Pattern */}
-        <div
-          className="absolute inset-0 opacity-[0.15]"
-          style={{
-            backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
-            backgroundSize: '40px 40px'
-          }}
-        />
-
-        {/* Ambient Glow Effects */}
-        <div className="hidden md:block absolute right-[10%] top-[10%] w-[400px] h-[400px] bg-white/5 blur-[140px] rounded-full pointer-events-none" />
-        <div className="hidden md:block absolute left-[5%] bottom-[20%] w-[250px] h-[250px] bg-black/40 blur-[100px] rounded-full pointer-events-none" />
-
-        {/* Vignette Overlay */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle,transparent_60%,rgba(0,0,0,0.3))]" />
+          {/* Technical Grid Pattern */}
+          <div
+            className="absolute inset-0 opacity-[0.08]"
+            style={{
+              backgroundImage: `linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)`,
+              backgroundSize: '45px 45px'
+            }}
+          />
 
         {/* Main Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-12 md:py-16 lg:py-20">
@@ -714,7 +709,7 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
               >
                 <img
                   src={vectoroverlay}
-                  alt="Mega Contracting Professional"
+                  alt="The Renov Team Professional"
                   loading="lazy"
                   className="w-full h-auto object-contain drop-shadow-[0_30px_60px_rgba(0,0,0,0.4)] will-change-transform transform-gpu"
                 />
@@ -732,7 +727,7 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
               className="inline-block mb-4"
             >
               <span className="px-3 py-1.5 text-xs font-semibold bg-background/20 border border-white/30 rounded-full text-white/90 backdrop-blur-sm">
-                APEX ROOFING & SOLAR
+                THE RENOV TEAM
               </span>
             </motion.div>
 
@@ -769,13 +764,13 @@ const CTASection = memo(({ cta }: CTASectionProps) => {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.98 }}
                   className={`
-                                        px-6 py-3 rounded-full font-bold transition-all duration-300 shadow-lg
-                                        flex items-center justify-center gap-2
-                                        ${button.primary
+                                          px-6 py-3 rounded-full font-bold transition-all duration-300 shadow-lg
+                                          flex items-center justify-center gap-2
+                                          ${button.primary
                       ? 'bg-background text-primary hover:bg-gray-100'
                       : 'bg-transparent text-white border-2 border-white/30 hover:bg-background/10'
                     }
-                                    `}
+                                      `}
                 >
                   {button.text}
                   <Icons.WhyChoose.ArrowRight />
@@ -842,7 +837,7 @@ const WhyChooseUs = () => {
     <section
       ref={sectionRef}
       className="relative bg-background py-20 md:py-24 lg:py-32 overflow-hidden"
-      aria-label="Why Choose Apex Roofing & Solar"
+      aria-label="Why Choose The Renov Team"
     >
       <CinematicBackground />
 

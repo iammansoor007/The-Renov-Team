@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Home, Sun, Droplets } from "lucide-react";
 import PaintDivider from "./ui/PaintDivider";
 
-import heroBg from "@/assets/bgimage.png";
+import heroBg from "@/assets/hero-bg.png";
 import {
   FiArrowRight,
   FiChevronDown,
@@ -516,7 +516,7 @@ const RoofingInquiryForm = () => {
                 Estimate Request Sent!
               </h3>
               <p className="text-muted-foreground text-sm max-w-xs mx-auto">
-                Thanks for contacting Apex Roofing & Solar. We'll reach out within 24 hours with your free estimate.
+                Thanks for contacting The Renov Team. We'll reach out within 24 hours with your free estimate.
               </p>
             </motion.div>
           )}
@@ -544,17 +544,18 @@ const Hero = () => {
     FiHome: FiHome,
     FiTool: FiTool,
     FiMapPin: FiMapPin,
+    FiMessageSquare: FiMessageSquare,
   };
 
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-screen overflow-hidden bg-secondary isolate"
+      className="relative min-h-screen overflow-hidden bg-black isolate"
     >
       <div className="absolute inset-0 -z-10">
         <motion.img
           src={heroBg}
-          alt="Apex Roofing & Solar - Professional roofing services"
+          alt="The Renov Team - Professional renovation & roofing services"
           loading="eager"
           {...({ fetchpriority: "high" } as any)}
           initial={{ scale: 1.1 }}
@@ -562,9 +563,8 @@ const Hero = () => {
           transition={{ duration: 10, ease: "easeOut" }}
           className="w-full h-full object-cover absolute inset-0 opacity-90 will-change-transform"
         />
-        {/* Subtly reduced Overlays */}
+        {/* Dark overlays */}
         <div className="absolute inset-0 bg-black/40" />
-        <div className="absolute inset-0 bg-primary/25 mix-blend-multiply" />
 
         {/* Softened Directional Gradients */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
@@ -648,7 +648,7 @@ const Hero = () => {
               </motion.div>
 
               <motion.div
-                className="grid grid-cols-2 lg:flex lg:flex-wrap justify-center lg:justify-start gap-6 sm:gap-8 pt-6 border-t border-border w-full"
+                className="grid grid-cols-2 lg:flex lg:flex-wrap justify-center lg:justify-start gap-4 sm:gap-6 lg:gap-8 pt-5 border-t border-white/15 w-full"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
@@ -657,17 +657,19 @@ const Hero = () => {
                   const StatIcon =
                     iconComponents[stat.icon as keyof typeof iconComponents];
                   return (
-                    <div key={stat.label} className="flex items-center gap-4 group">
-                      <div className="w-12 h-12 rounded-2xl bg-primary/5 flex items-center justify-center transition-all duration-300 group-hover:bg-primary/10 group-hover:scale-110">
-                        {StatIcon && (
-                          <StatIcon className="w-6 h-6 text-primary" />
-                        )}
+                    <div key={stat.label} className="flex items-center gap-2.5 sm:gap-3 group">
+                      {/* Icon box — always visible, solid bg so it shows clearly on mobile */}
+                      <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-primary/15 border border-primary/20 flex-shrink-0 flex items-center justify-center transition-all duration-300 group-hover:bg-primary/25 group-hover:scale-110">
+                        {StatIcon
+                          ? <StatIcon className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
+                          : <span className="w-4 h-4 rounded-full bg-primary" />
+                        }
                       </div>
-                      <div>
-                        <div className="text-3xl font-black text-white leading-none mb-1">
+                      <div className="min-w-0">
+                        <div className="text-base sm:text-xl lg:text-2xl font-black text-white leading-none mb-0.5 truncate">
                           {stat.value}
                         </div>
-                        <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-white/40">
+                        <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-bold text-white/45 truncate">
                           {stat.label}
                         </div>
                       </div>

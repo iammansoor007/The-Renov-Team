@@ -250,7 +250,7 @@ const Services = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.65 }}
           className="relative overflow-hidden rounded-3xl"
-          style={{ background: "linear-gradient(135deg, #3a0000 0%, #6b0000 35%, #4a0000 65%, #200000 100%)" }}
+          style={{ background: "linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--secondary)/0.75) 35%, hsl(var(--secondary)/0.9) 65%, hsl(var(--secondary)) 100%)" }}
         >
           {/* Grid lines — white so they're visible on red bg */}
           <div className="absolute inset-0 pointer-events-none" style={{
@@ -266,7 +266,7 @@ const Services = () => {
 
           {/* Top-right radial glow — warm highlight */}
           <div className="absolute -top-24 -right-24 w-[480px] h-[480px] pointer-events-none"
-            style={{ background: "radial-gradient(ellipse, rgba(255,120,120,0.4) 0%, transparent 65%)" }} />
+            style={{ background: "radial-gradient(ellipse, hsl(var(--primary)/0.35) 0%, transparent 65%)" }} />
 
           {/* Bottom-left dark shadow glow */}
           <div className="absolute -bottom-24 -left-24 w-[400px] h-[400px] pointer-events-none"
@@ -279,7 +279,7 @@ const Services = () => {
 
           {/* Inset border */}
           <div className="absolute inset-0 rounded-3xl pointer-events-none" style={{
-            boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12), 0 32px 80px -16px rgba(196,18,18,0.6)",
+            boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12), 0 32px 80px -16px hsl(var(--primary)/0.4)",
           }} />
 
           {/* Content */}
@@ -330,7 +330,7 @@ const Services = () => {
                   className="group/b1 relative flex items-center justify-center gap-3
                              px-10 py-5 rounded-2xl overflow-hidden font-black text-sm
                              uppercase tracking-widest text-white transition-all duration-300"
-                  style={{ background: "linear-gradient(135deg,#c41212,#ff4444,#c41212)" }}
+                  style={{ background: "linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary)/0.85), hsl(var(--primary)))" }}
                 >
                   <div className="absolute inset-0 bg-white/0 group-hover/b1:bg-white/10 transition-all duration-300" />
                   <span className="relative">{cta.buttonText}</span>
@@ -347,7 +347,7 @@ const Services = () => {
                              uppercase tracking-widest text-white/80
                              hover:text-white transition-all duration-300"
                   style={{
-                    background: "linear-gradient(#0f0f0f,#0f0f0f) padding-box, linear-gradient(135deg,rgba(196,18,18,0.6),rgba(255,100,100,0.3)) border-box",
+                    background: "linear-gradient(hsl(var(--secondary)/0.95), hsl(var(--secondary)/0.95)) padding-box, linear-gradient(135deg, hsl(var(--primary)/0.6), hsl(var(--primary)/0.3)) border-box",
                     border: "1px solid transparent",
                   }}
                 >

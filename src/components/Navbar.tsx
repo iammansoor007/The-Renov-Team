@@ -14,6 +14,7 @@ import {
   Users,
   Briefcase,
   MessageSquare,
+  LayersIcon as Layout,
   Phone,
   FileText,
   CheckCircle,
@@ -21,8 +22,8 @@ import {
   ClipboardCheck,
   Clock,
 } from "lucide-react";
-import logo from "../assets/apexlogoreal.png";
-import logo2nd from "../assets/apexlogoreal.png";
+import logo from "../assets/therenovlogo.png";
+import logo2nd from "../assets/therenovlogo.png";
 import completeData from "../src/data/completeData.json";
 
 const iconMap = {
@@ -194,7 +195,7 @@ const Navbar = () => {
               <div className="h-16 w-48 rounded-2xl flex items-center justify-center overflow-hidden">
                 <img
                   src={logo}
-                  alt="Eagle Revolution Logo"
+                  alt="The Renov Team Logo"
                   className="h-full w-full object-contain p-1"
                 />
               </div>
@@ -451,7 +452,7 @@ const Navbar = () => {
                       <div className="h-12 w-36 rounded-xl flex items-center justify-center overflow-hidden">
                         <img
                           src={logo2nd}
-                          alt="Eagle Revolution Logo"
+                          alt="The Renov Team Logo"
                           className="h-full w-full object-contain"
                         />
                       </div>

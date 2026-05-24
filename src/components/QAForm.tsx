@@ -746,7 +746,7 @@ const GetQuote = () => {
       .join(", ");
 
     const emailContent = `
-🏠 Apex Roofing & Solar QUOTE REQUEST
+🏠 The Renov Team QUOTE REQUEST
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -773,7 +773,7 @@ ${formData.message}
     try {
       try {
         const response = await fetch(
-          "https://formsubmit.co/ajax/Luis@apexroofingandsolar.com",
+          "https://formsubmit.co/ajax/info@therenovteam.com",
           {
             method: "POST",
             headers: {
@@ -781,7 +781,7 @@ ${formData.message}
               Accept: "application/json",
             },
             body: JSON.stringify({
-              _subject: `🏠 Apex Roofing & Solar Quote Request - ${formData.name}`,
+              _subject: `🏠 The Renov Team Quote Request - ${formData.name}`,
               name: formData.name,
               email: formData.email,
               phone: formData.phone,
@@ -820,7 +820,7 @@ ${formData.message}
         console.log("FormSubmit failed, using mailto fallback");
       }
 
-      window.location.href = `mailto:${email}?subject=🖌️ Apex Roofing & Solar Quote Request - ${formData.name}&body=${encodeURIComponent(emailContent)}`;
+      window.location.href = `mailto:${email}?subject=🖌️ The Renov Team Quote Request - ${formData.name}&body=${encodeURIComponent(emailContent)}`;
       setShowSuccess(true);
       setFormStep(1);
       setSelectedServices([]);

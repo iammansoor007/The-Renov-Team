@@ -1,3 +1,40 @@
+/* Space Grotesk Font-Face Declarations (Statically Served) */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url('/fonts/space-grotesk-latin-300-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('/fonts/space-grotesk-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('/fonts/space-grotesk-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('/fonts/space-grotesk-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url('/fonts/space-grotesk-latin-700-normal.woff2') format('woff2');
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -14,76 +51,79 @@
   }
 
   :root {
-    /* DR PAINT EXACT BRAND THEME */
-    --background: 0 0% 100%;
-    /* White */
+    /* ===============================
+       LIGHT MODE BRAND THEME
+       Inspired from your logo colors
+       Gold + Cream + Dark Brown
+    ================================= */
 
-    --foreground: 0 0% 0%;
-    /* Pure Black */
+    --background: 42 45% 98%;
+    /* soft warm white */
 
-    --popover-foreground: 0 0% 0%;
-    --card-foreground: 0 0% 0%;
+    --foreground: 20 35% 12%;
+    /* deep brown text */
+
+    --popover-foreground: 20 35% 12%;
+    --card-foreground: 20 35% 12%;
+
     --card: 0 0% 100%;
     --popover: 0 0% 100%;
 
-    /* OFFICIAL APEX RED */
-    --primary: 0 84% 44%;
-    /* #c41212 */
+    /* PRIMARY GOLD */
+    --primary: 42 88% 53%;
+    /* logo gold */
 
     --primary-foreground: 0 0% 100%;
-    /* White */
 
-    /* BLACK / DARK SURFACE */
-    --secondary: 0 0% 7%;
-    /* #121212 */
+    /* SECONDARY DARK BROWN */
+    --secondary: 18 45% 16%;
+    /* dark chocolate brown */
 
     --secondary-foreground: 0 0% 100%;
 
-    /* RED CTA */
-    --accent: 0 84% 44%;
-    /* Strong professional red */
+    /* ACCENT GOLD */
+    --accent: 38 82% 48%;
 
     --accent-foreground: 0 0% 100%;
-    /* White */
 
-    --muted: 0 0% 100%;
-    --muted-foreground: 0 0% 45%;
-    --border: 0 0% 89%;
+    /* MUTED / SURFACES */
+    --muted: 45 40% 95%;
+    --muted-foreground: 25 18% 35%;
+
+    --border: 42 20% 88%;
     --input: 0 0% 100%;
 
-    --destructive: 0 78% 52%;
-
+    --destructive: 0 75% 55%;
     --destructive-foreground: 0 0% 100%;
 
-    --ring: 0 84% 44%;
+    --ring: 42 88% 53%;
 
-    --radius: 0.55rem;
+    --radius: 0.75rem;
 
-    /* CUSTOM BRAND */
-    --deep: 0 0% 7%;
+    /* CUSTOM BRAND COLORS */
+    --deep: 18 45% 16%;
     --surface: 0 0% 100%;
-    --surface-light: 0 0% 100%;
-    --text-dark: 0 0% 7%;
+    --surface-light: 45 50% 96%;
+    --text-dark: 20 35% 12%;
 
     /* SIDEBAR */
-    --sidebar-background: 0 0% 7%;
-    --sidebar-foreground: 0 0% 100%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 20 35% 12%;
 
-    --sidebar-primary: 0 84% 44%;
+    --sidebar-primary: 42 88% 53%;
     --sidebar-primary-foreground: 0 0% 100%;
 
-    --sidebar-accent: 0 84% 44%;
+    --sidebar-accent: 38 82% 48%;
     --sidebar-accent-foreground: 0 0% 100%;
 
-    --sidebar-border: 220 25% 18%;
+    --sidebar-border: 42 20% 88%;
 
-    --sidebar-ring: 0 84% 44%;
+    --sidebar-ring: 42 88% 53%;
 
-    /* TYPOGRAPHY — self-hosted via @fontsource, no network request, no FOUT */
-    --font-heading: 'Space Grotesk', sans-serif;
-    --font-body: 'Space Grotesk', sans-serif;
+    /* TYPOGRAPHY */
+    --font-heading: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+    --font-body: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
   }
-
 }
 
 @layer base {
@@ -100,6 +140,11 @@
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+
+    /* LIGHT MODE BACKGROUND */
+    background: linear-gradient(180deg,
+        hsl(42 45% 98%) 0%,
+        hsl(45 50% 96%) 100%);
   }
 
   #root {
@@ -117,6 +162,18 @@
     font-family: var(--font-heading);
     letter-spacing: -0.03em;
     line-height: 1.05;
+    color: hsl(var(--secondary));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-black,
+  .font-extrabold {
+    font-weight: 700 !important;
   }
 
   section {
@@ -125,8 +182,7 @@
     contain-intrinsic-size: 1px 1000px;
   }
 
-  /* Exempt hero and navbar from content-visibility auto to ensure they are always ready */
-  #hero, 
+  #hero,
   .navbar,
   header {
     content-visibility: visible !important;
@@ -176,7 +232,7 @@
     line-height: 1.5;
   }
 
-  /* BLUE BRAND LINE */
+  /* GOLD BRAND LINE */
   .accent-line {
     @apply w-14 h-1 rounded-full;
     background: hsl(var(--primary));
@@ -186,37 +242,47 @@
     @apply grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8;
   }
 
-  /* OFFICIAL BRAND TEXT */
+  /* GOLD TEXT GRADIENT */
   .text-gradient {
-    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 70%);
+    background: linear-gradient(135deg,
+        hsl(var(--primary)) 0%,
+        hsl(var(--secondary)) 100%);
+
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
-  /* PRIMARY BLUE BUTTON */
+  /* CTA BUTTON */
   .bg-gradient-cta {
-    background: hsl(var(--primary));
+    background: linear-gradient(135deg,
+        hsl(var(--primary)),
+        hsl(var(--accent)));
+
     color: white;
   }
 
-  /* RED CTA BUTTON */
+  /* PRIMARY BUTTON */
   .drpaint-btn-primary {
-    background: hsl(var(--accent));
+    background: linear-gradient(135deg,
+        hsl(var(--primary)),
+        hsl(var(--accent)));
+
     color: white;
     transition: all 0.35s ease;
     border-radius: 0.75rem;
     font-weight: 600;
+    box-shadow: 0 10px 25px rgba(247, 183, 24, 0.25);
   }
 
   .drpaint-btn-primary:hover {
-    background: hsl(var(--accent) / 0.9);
     transform: translateY(-3px);
-    box-shadow: 0 12px 28px rgba(214, 40, 40, 0.28);
+    box-shadow: 0 16px 35px rgba(247, 183, 24, 0.35);
+    filter: brightness(1.03);
   }
 
-  /* BLUE SECONDARY BUTTON */
+  /* SECONDARY BUTTON */
   .drpaint-btn-secondary {
-    background: hsl(var(--primary));
+    background: hsl(var(--secondary));
     color: white;
     transition: all 0.35s ease;
     border-radius: 0.75rem;
@@ -224,43 +290,44 @@
   }
 
   .drpaint-btn-secondary:hover {
-    background: hsl(var(--primary) / 0.9);
+    background: hsl(var(--secondary) / 0.92);
     transform: translateY(-2px);
   }
 
   /* CARD SYSTEM */
   .drpaint-card {
-    background: white;
-    border: 1px solid rgba(43, 90, 147, 0.08);
-    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(247, 183, 24, 0.12);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     border-radius: 1rem;
+    backdrop-filter: blur(8px);
   }
 
   .drpaint-shadow {
-    box-shadow: 0 10px 25px rgba(43, 90, 147, 0.12);
+    box-shadow: 0 10px 25px rgba(247, 183, 24, 0.15);
   }
 
   /* NAVBAR */
   .navbar-glass {
     background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid rgba(43, 90, 147, 0.08);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(247, 183, 24, 0.12);
   }
 
   /* HERO OVERLAY */
   .hero-overlay {
     background: linear-gradient(135deg,
-        rgba(196, 18, 18, 0.9),
-        rgba(0, 0, 0, 0.85));
+        rgba(247, 183, 24, 0.88),
+        rgba(45, 16, 7, 0.88));
   }
 
-  /* RED HIGHLIGHT */
-  .red-accent {
+  /* BRAND ACCENTS */
+  .gold-accent {
     color: hsl(var(--accent));
   }
 
-  .blue-accent {
-    color: hsl(var(--primary));
+  .brown-accent {
+    color: hsl(var(--secondary));
   }
 
   .will-change-gpu {
@@ -268,5 +335,19 @@
     transform: translateZ(0);
     backface-visibility: hidden;
     perspective: 1000px;
+  }
+
+  /* ULTRA-SMOOTH PREMIUM FLOATING MICRO-ANIMATION */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-8px) rotate(1deg);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
   }
 }

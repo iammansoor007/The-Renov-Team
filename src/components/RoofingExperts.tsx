@@ -1,6 +1,6 @@
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import { useRef, useEffect, useState, useCallback, useMemo, memo } from "react";
-import AboutImg from "@/assets/aboutimageaoex.png";
+import AboutImg from "@/assets/aboutimagee.png";
 import completeData from "../src/data/completeData.json";
 import PaintDivider from "./ui/PaintDivider";
 
@@ -174,7 +174,7 @@ export default function AboutSection() {
     <section
       ref={sectionRef}
       className="relative bg-background overflow-hidden py-6 md:py-8 lg:py-12"
-      aria-label="About Apex Roofing & Solar"
+      aria-label="About The Renov Team"
     >
       <div className="absolute inset-0">
         <ParticlesBackground />
